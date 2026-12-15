@@ -1,0 +1,120 @@
+{
+  "metadados": {
+    "tabela": "propaae_status_beneficio",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Ativo",
+      "n": 35,
+      "percentual": 58.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Concluído",
+      "n": 12,
+      "percentual": 20.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Indeferido",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Ativo",
+      "n": 39,
+      "percentual": 65.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Concluído",
+      "n": 11,
+      "percentual": 18.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Ativo",
+      "n": 32,
+      "percentual": 53.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Concluído",
+      "n": 15,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Indeferido",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

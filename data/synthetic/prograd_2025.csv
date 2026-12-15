@@ -1,0 +1,121 @@
+MATRICULA_ALUNO,ANO_INGRESSO_CURSO,FORMA_INGRESSO,FAIXA_RENDA,ESCOL_MAE,ESCOL_PAI,TIPO_ESCOLA_EM,COR_RACA,GENERO_ALUNO,TRABALHO_ATUAL
+202510001,2025,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,Ensino Médio completo,Pública,PRETO(A),Masculino,ESTAGIO / BOLSA
+202510002,2025,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,Ensino Fundamental incompleto,PÚBLICA,Parda,MASCULINO,ESTAGIO / BOLSA
+202510003,2025,COTA_PPI,Até 1 SM,,Ensino Médio completo,Pública,PARDO(A),Feminino,Não trabalha
+202510004,2025,Cota PPI,ATÉ 1 SM,Ensino Superior completo ou pós-graduação,FUNDAMENTAL COMPLETO,Pública,Parda,Masculino,NAO TRABALHA
+202510005,2025,AC,1.5 - 3.0 SM,Ensino Fundamental completo,,Pública,Branca,Feminino,Trabalho informal ou autônomo
+202510006,2025,Cota PPI,<= 1 SM,Ensino Superior incompleto,SEM ESCOLARIDADE,PUBLICA E PRIVADA,Preta,Feminino,Não trabalha
+202510007,2025,Cota PPI,1.0 - 1.5 SM,Ensino Superior completo ou pós-graduação,Ensino Fundamental incompleto,Pública,Preta,MASCULINO,ESTAGIO / BOLSA
+202510008,2025,Cota Escola Pública,1.0 - 1.5 SM,MÉDIO COMPLETO,SEM ESCOLARIDADE,Pública,Preta,Feminino,NAO TRABALHA
+202510009,2025,COTA_PPI,Até 1 SM,Ensino Fundamental incompleto,FUNDAMENTAL COMPLETO,Pública,,Feminino,Não trabalha
+202510010,2025,EP,Até 1 SM,Ensino Médio completo,Ensino Superior completo ou pós-graduação,Pública,PRETO(A),F,Estágio ou bolsa acadêmica
+202510011,2025,Ampla Concorrência,"Mais de 1 a 1,5 SM",Sem escolaridade,SUPERIOR INCOMPLETO,Privada com bolsa,PARDO(A),Feminino,Trabalho formal (CLT/estatutário)
+202510012,2025,Cota Escola Pública,Acima de 5 SM,SUPERIOR INCOMPLETO,Ensino Fundamental completo,,PARDO(A),Feminino,
+202510013,2025,AC,"Mais de 1,5 a 3 SM",,MEDIO COMPLETO,PUBLICA,Parda,NAO BINARIO,
+202510014,2025,Cota PPI,"MAIS DE 1 A 1,5 SM",MÉDIO COMPLETO,,PÚBLICA,Parda,FEMININO,Não trabalha
+202510015,2025,Cota Quilombola/Indígena,ATÉ 1 SM,Ensino Superior completo ou pós-graduação,Ensino Superior incompleto,Pública,Preta,FEMININO,Estágio ou bolsa acadêmica
+202510016,2025,Cota PPI,"Mais de 1,5 a 3 SM",FUNDAMENTAL INCOMPLETO,FUNDAMENTAL INCOMPLETO,PÚBLICA,,FEMININO,NAO TRABALHA
+202510017,2025,COTA_PPI,Até 1 SM,Ensino Fundamental completo,Ensino Fundamental completo,PRIVADA C/ BOLSA,PRETO(A),Feminino,Trabalho formal (CLT/estatutário)
+202510018,2025,PPI,"Mais de 1 a 1,5 SM",Ensino Médio completo,Ensino Fundamental completo,Privada sem bolsa,Branca,Feminino,Não trabalha
+202510019,2025,Cota PcD,1.5 - 3.0 SM,Ensino Fundamental completo,SEM ESCOLARIDADE,Pública,Preta,Não binário,Estágio ou bolsa acadêmica
+202510020,2025,Ampla Concorrência,"Mais de 1 a 1,5 SM",FUNDAMENTAL INCOMPLETO,FUNDAMENTAL COMPLETO,PÚBLICA,PARDO(A),Feminino,Não trabalha
+202510021,2025,Ampla Concorrência,Até 1 SM,Sem escolaridade,Ensino Superior completo ou pós-graduação,Pública,BRANCO(A),Feminino,Trabalho formal (CLT/estatutário)
+202510022,2025,Cota PPI,Até 1 SM,,SUPERIOR COMPLETO / POS,Pública,PARDO(A),Feminino,TRABALHO FORMAL
+202510023,2025,Cota Escola Pública,Até 1 SM,Ensino Médio completo,Sem escolaridade,PÚBLICA,Parda,Feminino,TRABALHO INFORMAL
+202510024,2025,Cota Escola Pública,"MAIS DE 1 A 1,5 SM",MÉDIO COMPLETO,Ensino Médio incompleto,Pública,PARDO(A),Feminino,Não trabalha
+202510025,2025,Ampla Concorrência,Mais de 3 a 5 SM,,FUNDAMENTAL COMPLETO,PÚBLICA,PRETO(A),Feminino,Trabalho informal ou autônomo
+202510026,2025,Cota PPI,Até 1 SM,Ensino Médio incompleto,Ensino Médio incompleto,Pública e privada,Parda,FEMININO,Não trabalha
+202510027,2025,AC,1.0 - 1.5 SM,FUNDAMENTAL COMPLETO,Ensino Médio incompleto,Pública,BRANCO(A),Feminino,Não trabalha
+202510028,2025,Ampla Concorrência,"Mais de 1,5 a 3 SM",Ensino Fundamental incompleto,SEM ESCOLARIDADE,PUBLICA,Não declarada,Masculino,NAO TRABALHA
+202510029,2025,Ampla Concorrência,Até 1 SM,Ensino Superior incompleto,Ensino Superior incompleto,Pública,PARDO(A),Feminino,NAO TRABALHA
+202510030,2025,Cota Escola Pública,Até 1 SM,Ensino Fundamental completo,SUPERIOR COMPLETO / POS,PUBLICA,Parda,Feminino,ESTAGIO / BOLSA
+202510031,2025,Cota PPI,"Mais de 1 a 1,5 SM",MEDIO INCOMPLETO,Ensino Médio completo,Pública,Parda,FEMININO,NAO TRABALHA
+202510032,2025,EP,"Mais de 1,5 a 3 SM",SUPERIOR COMPLETO / POS,Ensino Médio completo,Pública,PARDO(A),Feminino,Não trabalha
+202510033,2025,Cota PPI,"Mais de 1 a 1,5 SM",Ensino Médio incompleto,MÉDIO INCOMPLETO,Pública,PRETO(A),Masculino,Estágio ou bolsa acadêmica
+202510034,2025,COTA_PPI,1.5 - 3.0 SM,MÉDIO COMPLETO,Ensino Fundamental completo,Pública,Preta,FEMININO,Trabalho informal ou autônomo
+202510035,2025,Cota Escola Pública,Mais de 3 a 5 SM,,FUNDAMENTAL INCOMPLETO,Pública,Preta,F,
+202510036,2025,COTA_PPI,"Mais de 1,5 a 3 SM",,Ensino Médio completo,,PARDO(A),Feminino,Estágio ou bolsa acadêmica
+202510037,2025,Cota PPI,ACIMA DE 5 SM,SEM ESCOLARIDADE,SEM ESCOLARIDADE,Pública,PRETO(A),Masculino,NAO TRABALHA
+202510038,2025,Cota PPI,"MAIS DE 1,5 A 3 SM",Ensino Superior incompleto,Ensino Superior incompleto,PÚBLICA,PRETO(A),Feminino,Trabalho formal (CLT/estatutário)
+202510039,2025,Ampla Concorrencia,Mais de 3 a 5 SM,SUPERIOR INCOMPLETO,Ensino Fundamental completo,Pública,Preta,F,NAO TRABALHA
+202510040,2025,Ampla Concorrencia,"Mais de 1,5 a 3 SM",Ensino Fundamental incompleto,Ensino Fundamental completo,PÚBLICA,Amarela,Feminino,Não trabalha
+202510041,2025,Cota PcD,"Mais de 1,5 a 3 SM",FUNDAMENTAL INCOMPLETO,Ensino Fundamental completo,PRIVADA S/ BOLSA,Preta,Feminino,Não trabalha
+202510042,2025,Cota PPI,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Ensino Superior completo ou pós-graduação,PRIVADA C/ BOLSA,PRETO(A),MASCULINO,ESTAGIO / BOLSA
+202510043,2025,Cota Quilombola/Indígena,,Ensino Médio completo,Ensino Fundamental incompleto,Pública,,FEMININO,NAO TRABALHA
+202510044,2025,Cota Quilombola/Indígena,"Mais de 1 a 1,5 SM",MÉDIO COMPLETO,Ensino Fundamental incompleto,PÚBLICA,Preta,Feminino,ESTAGIO / BOLSA
+202510045,2025,Ampla Concorrência,"Mais de 1,5 a 3 SM",MÉDIO COMPLETO,Ensino Fundamental incompleto,Pública,INDIGENA,FEMININO,Não trabalha
+202510046,2025,Cota PPI,"Mais de 1 a 1,5 SM",SUPERIOR COMPLETO / POS,Ensino Médio completo,Privada sem bolsa,BRANCO(A),Masculino,ESTAGIO / BOLSA
+202510047,2025,Cota Escola Pública,3.0 - 5.0 SM,FUNDAMENTAL COMPLETO,Ensino Superior completo ou pós-graduação,PÚBLICA,Parda,FEMININO,ESTAGIO / BOLSA
+202510048,2025,Cota PPI,"Mais de 1 a 1,5 SM",Ensino Médio completo,FUNDAMENTAL INCOMPLETO,Privada com bolsa,Parda,Feminino,NAO TRABALHA
+202510049,2025,Ampla Concorrência,1.5 - 3.0 SM,Ensino Médio incompleto,Ensino Superior completo ou pós-graduação,PUBLICA,Parda,Prefiro não informar,
+202510050,2025,AC,"Mais de 1,5 a 3 SM",FUNDAMENTAL COMPLETO,Ensino Fundamental incompleto,PUBLICA,Preta,Feminino,Estágio ou bolsa acadêmica
+202510051,2025,PPI,Acima de 5 SM,Ensino Superior completo ou pós-graduação,MEDIO COMPLETO,Pública,Parda,Masculino,Estágio ou bolsa acadêmica
+202510052,2025,Cota PPI,Até 1 SM,,Sem escolaridade,PUBLICA,PRETO(A),Feminino,Não trabalha
+202510053,2025,COTA_PPI,1.5 - 3.0 SM,Ensino Médio completo,Ensino Médio incompleto,PRIVADA C/ BOLSA,PRETO(A),F,ESTAGIO / BOLSA
+202510054,2025,Cota Escola Pública,"Mais de 1,5 a 3 SM",SUPERIOR INCOMPLETO,MEDIO COMPLETO,Pública,PARDO(A),Feminino,Não trabalha
+202510055,2025,Cota Escola Pública,Mais de 3 a 5 SM,Ensino Superior completo ou pós-graduação,MEDIO INCOMPLETO,,Preta,Feminino,NAO TRABALHA
+202510056,2025,Cota PcD,MAIS DE 3 A 5 SM,Ensino Médio incompleto,Ensino Fundamental incompleto,PUBLICA,Preta,Feminino,NAO TRABALHA
+202510057,2025,Cota Escola Pública,"Mais de 1 a 1,5 SM",FUNDAMENTAL COMPLETO,Ensino Superior incompleto,Pública,,Feminino,Estágio ou bolsa acadêmica
+202510058,2025,Cota Escola Pública,"MAIS DE 1 A 1,5 SM",SUPERIOR INCOMPLETO,Ensino Superior completo ou pós-graduação,Pública,PARDO(A),Masculino,NAO TRABALHA
+202510059,2025,COTA_PPI,ATÉ 1 SM,Ensino Superior incompleto,Ensino Médio incompleto,Pública,Preta,F,TRABALHO FORMAL
+202510060,2025,Cota Escola Publica,Acima de 5 SM,Ensino Médio incompleto,Ensino Médio completo,Pública,Preta,Feminino,Não trabalha
+202510061,2025,PPI,<= 1 SM,Ensino Superior incompleto,SUPERIOR INCOMPLETO,PUBLICA,Preta,Feminino,Trabalho formal (CLT/estatutário)
+202510062,2025,Cota Escola Pública,,Ensino Fundamental incompleto,Ensino Fundamental incompleto,Privada sem bolsa,PRETO(A),F,NAO TRABALHA
+202510063,2025,PPI,"Mais de 1,5 a 3 SM",Ensino Médio completo,SUPERIOR COMPLETO / POS,Pública,Branca,FEMININO,
+202510064,2025,QI,"Mais de 1 a 1,5 SM",Ensino Superior completo ou pós-graduação,FUNDAMENTAL INCOMPLETO,Privada sem bolsa,Branca,MASCULINO,Trabalho formal (CLT/estatutário)
+202510065,2025,QI,Até 1 SM,Ensino Fundamental completo,Ensino Superior incompleto,PRIVADA C/ BOLSA,Parda,FEMININO,
+202510066,2025,Cota PPI,<= 1 SM,Ensino Médio incompleto,Sem escolaridade,PÚBLICA,Parda,Feminino,NAO TRABALHA
+202510067,2025,Cota Escola Publica,3.0 - 5.0 SM,Ensino Superior completo ou pós-graduação,FUNDAMENTAL COMPLETO,PUBLICA,Parda,,Estágio ou bolsa acadêmica
+202510068,2025,Cota PPI,"Mais de 1 a 1,5 SM",SUPERIOR INCOMPLETO,Ensino Médio incompleto,PUBLICA E PRIVADA,Parda,Feminino,Trabalho informal ou autônomo
+202510069,2025,Cota PPI,Até 1 SM,Ensino Superior completo ou pós-graduação,Ensino Médio incompleto,Pública,Preta,,Trabalho informal ou autônomo
+202510070,2025,Cota PPI,1.5 - 3.0 SM,FUNDAMENTAL COMPLETO,,PUBLICA,Preta,Feminino,Não trabalha
+202510071,2025,Cota PPI,ATÉ 1 SM,SUPERIOR COMPLETO / POS,SUPERIOR COMPLETO / POS,,Parda,F,TRABALHO FORMAL
+202510072,2025,Cota PPI,Mais de 3 a 5 SM,Ensino Fundamental incompleto,SEM ESCOLARIDADE,PUBLICA,Parda,Feminino,Não trabalha
+202510073,2025,PPI,Até 1 SM,MEDIO INCOMPLETO,Ensino Fundamental incompleto,Pública,,Feminino,Não trabalha
+202510074,2025,Cota PPI,Até 1 SM,MEDIO INCOMPLETO,Ensino Fundamental completo,Privada com bolsa,,Feminino,ESTAGIO / BOLSA
+202510075,2025,Ampla Concorrência,Até 1 SM,Ensino Superior incompleto,Ensino Médio incompleto,Pública,PARDO(A),M,Estágio ou bolsa acadêmica
+202510076,2025,Cota Escola Publica,"Mais de 1 a 1,5 SM",Ensino Superior completo ou pós-graduação,MEDIO INCOMPLETO,PRIVADA S/ BOLSA,Preta,,ESTAGIO / BOLSA
+202510077,2025,Cota PPI,"Mais de 1 a 1,5 SM",SUPERIOR INCOMPLETO,Ensino Superior incompleto,PÚBLICA,Parda,Feminino,Trabalho informal ou autônomo
+202510078,2025,Ampla Concorrência,"MAIS DE 1,5 A 3 SM",,,,Parda,Feminino,Não trabalha
+202510079,2025,Cota PPI,"Mais de 1 a 1,5 SM",Ensino Fundamental completo,Sem escolaridade,Pública,Parda,Feminino,Estágio ou bolsa acadêmica
+202510080,2025,Cota PPI,,Ensino Médio incompleto,MÉDIO INCOMPLETO,Pública,Preta,Feminino,Não trabalha
+202510081,2025,Ampla Concorrência,ATÉ 1 SM,MÉDIO INCOMPLETO,Ensino Médio completo,PÚBLICA,Preta,Feminino,Não trabalha
+202510082,2025,Cota PPI,ATÉ 1 SM,Sem escolaridade,MÉDIO INCOMPLETO,Pública,BRANCO(A),Feminino,NAO TRABALHA
+202510083,2025,Cota PPI,Mais de 3 a 5 SM,MÉDIO INCOMPLETO,SEM ESCOLARIDADE,PÚBLICA,PARDO(A),Feminino,Trabalho informal ou autônomo
+202510084,2025,COTA_PPI,Até 1 SM,Ensino Superior incompleto,FUNDAMENTAL COMPLETO,PÚBLICA,Preta,Feminino,Estágio ou bolsa acadêmica
+202510085,2025,Cota Escola Pública,Acima de 5 SM,Ensino Médio completo,FUNDAMENTAL COMPLETO,Pública,PRETO(A),Feminino,NAO TRABALHA
+202510086,2025,Cota PPI,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,Ensino Fundamental incompleto,Pública,Branca,F,Trabalho formal (CLT/estatutário)
+202510087,2025,Cota Escola Pública,ATÉ 1 SM,Ensino Fundamental completo,SUPERIOR INCOMPLETO,Pública,Parda,Feminino,TRABALHO INFORMAL
+202510088,2025,Cota PPI,Até 1 SM,Ensino Médio incompleto,FUNDAMENTAL COMPLETO,Pública,Branca,Feminino,Trabalho informal ou autônomo
+202510089,2025,AC,ATÉ 1 SM,Sem escolaridade,Ensino Médio completo,,PARDO(A),Feminino,Estágio ou bolsa acadêmica
+202510090,2025,Cota PPI,1.5 - 3.0 SM,Ensino Fundamental completo,MÉDIO INCOMPLETO,,Parda,M,Não trabalha
+202510091,2025,COTA_PPI,"Mais de 1 a 1,5 SM",Ensino Médio incompleto,Ensino Superior completo ou pós-graduação,PÚBLICA,,Feminino,Estágio ou bolsa acadêmica
+202510092,2025,Cota PPI,"Mais de 1 a 1,5 SM",Ensino Fundamental incompleto,SEM ESCOLARIDADE,PÚBLICA,Preta,Feminino,TRABALHO FORMAL
+202510093,2025,EP,"Mais de 1,5 a 3 SM",Sem escolaridade,SEM ESCOLARIDADE,PÚBLICA,PARDO(A),Feminino,Trabalho informal ou autônomo
+202510094,2025,COTA_PPI,"Mais de 1,5 a 3 SM",Ensino Médio completo,FUNDAMENTAL COMPLETO,Pública,Parda,F,TRABALHO FORMAL
+202510095,2025,PPI,Mais de 3 a 5 SM,MÉDIO INCOMPLETO,MEDIO INCOMPLETO,Pública,Preta,FEMININO,ESTAGIO / BOLSA
+202510096,2025,Ampla Concorrencia,Acima de 5 SM,Ensino Fundamental completo,Ensino Fundamental completo,Pública,BRANCO(A),Feminino,Não trabalha
+202510097,2025,Cota PcD,"Mais de 1,5 a 3 SM",Ensino Fundamental incompleto,SUPERIOR INCOMPLETO,Privada com bolsa,PARDO(A),F,
+202510098,2025,Cota PPI,"Mais de 1,5 a 3 SM",MEDIO INCOMPLETO,FUNDAMENTAL INCOMPLETO,Privada com bolsa,Preta,F,NAO TRABALHA
+202510099,2025,Pessoa com Deficiência,"Mais de 1,5 a 3 SM",Ensino Médio incompleto,Sem escolaridade,Pública,PARDO(A),Feminino,NAO TRABALHA
+202510100,2025,Cota PcD,"Mais de 1 a 1,5 SM",MÉDIO INCOMPLETO,Ensino Fundamental completo,Pública,BRANCO(A),,ESTAGIO / BOLSA
+202510101,2025,Quilombola/Indigena,"Mais de 1,5 a 3 SM",,SUPERIOR INCOMPLETO,Pública,Branca,Feminino,ESTAGIO / BOLSA
+202510102,2025,COTA_PPI,Até 1 SM,SEM ESCOLARIDADE,SUPERIOR INCOMPLETO,Pública e privada,Parda,Feminino,TRABALHO INFORMAL
+202510103,2025,PPI,"Mais de 1,5 a 3 SM",Ensino Superior completo ou pós-graduação,Ensino Superior incompleto,Pública,Indígena,Feminino,Trabalho formal (CLT/estatutário)
+202510104,2025,AC,Acima de 5 SM,SEM ESCOLARIDADE,Ensino Médio incompleto,PÚBLICA,Branca,Feminino,TRABALHO INFORMAL
+202510105,2025,EP,<= 1 SM,Ensino Médio incompleto,,Pública,Branca,Feminino,TRABALHO FORMAL
+202510106,2025,Cota PPI,"Mais de 1,5 a 3 SM",FUNDAMENTAL INCOMPLETO,MÉDIO COMPLETO,PUBLICA,Branca,Feminino,Trabalho formal (CLT/estatutário)
+202510107,2025,Cota Escola Publica,Mais de 3 a 5 SM,Ensino Médio incompleto,,Pública,Parda,Feminino,Não trabalha
+202510108,2025,PPI,Até 1 SM,Ensino Fundamental incompleto,Ensino Médio incompleto,,Parda,Feminino,ESTAGIO / BOLSA
+202510109,2025,Ampla Concorrência,"MAIS DE 1 A 1,5 SM",SUPERIOR COMPLETO / POS,Ensino Superior incompleto,Pública,PARDO(A),,NAO TRABALHA
+202510110,2025,Cota Escola Pública,Mais de 3 a 5 SM,,FUNDAMENTAL COMPLETO,Pública,PARDO(A),FEMININO,NAO TRABALHA
+202510111,2025,EP,> 5 SM,MEDIO COMPLETO,Ensino Médio completo,PRIVADA C/ BOLSA,Preta,FEMININO,Não trabalha
+202510112,2025,Cota Escola Pública,ATÉ 1 SM,Ensino Fundamental incompleto,MEDIO INCOMPLETO,Privada sem bolsa,PARDO(A),FEMININO,TRABALHO INFORMAL
+202510113,2025,AC,"Mais de 1 a 1,5 SM",Sem escolaridade,Ensino Médio incompleto,PÚBLICA,Indígena,Feminino,TRABALHO FORMAL
+202510114,2025,Ampla Concorrência,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Sem escolaridade,Pública,PARDO(A),Masculino,Trabalho informal ou autônomo
+202510115,2025,Cota PPI,Até 1 SM,Ensino Médio incompleto,Ensino Médio completo,PÚBLICA,Não declarada,MASCULINO,TRABALHO INFORMAL
+202510116,2025,Cota Escola Pública,1.0 - 1.5 SM,,SUPERIOR COMPLETO / POS,PRIVADA C/ BOLSA,PARDO(A),,TRABALHO INFORMAL
+202510117,2025,Ampla Concorrência,Até 1 SM,,Sem escolaridade,PÚBLICA,Preta,Feminino,
+202510118,2025,AC,Até 1 SM,Ensino Médio completo,Ensino Fundamental completo,PUBLICA,Preta,Feminino,Trabalho informal ou autônomo
+202510119,2025,EP,"Mais de 1 a 1,5 SM",Ensino Superior completo ou pós-graduação,Sem escolaridade,Privada com bolsa,Branca,Feminino,Trabalho informal ou autônomo
+202510120,2025,Ampla Concorrência,"MAIS DE 1,5 A 3 SM",Ensino Fundamental completo,SEM ESCOLARIDADE,PÚBLICA,PARDO(A),F,Trabalho informal ou autônomo

@@ -1,0 +1,503 @@
+{
+  "metadados": {
+    "tabela": "cruzamento_raca_acao",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Indígena",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Não declarada",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Não declarada",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 9,
+      "percentual": 18.75,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Amarela",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Indígena",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Indígena",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Não declarada",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": 5,
+      "percentual": 10.42,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": 5,
+      "percentual": 10.42,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Amarela",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Amarela",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Branca",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Indígena",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Parda",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "raca_cor": "Preta",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

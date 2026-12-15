@@ -1,0 +1,110 @@
+# Mapeamento de colunas e categorias brutas para o ano de 2025.
+# SUPOSIÇÃO: Nomes de colunas e grafias brutas simuladas para 2025 (formato UPPER_SNAKE_CASE).
+ano: 2025
+
+PROGRAD:
+  colunas:
+    MATRICULA_ALUNO: matricula
+    ANO_INGRESSO_CURSO: ano_ingresso
+    FORMA_INGRESSO: modalidade_ingresso
+    FAIXA_RENDA: faixa_renda_familiar
+    ESCOL_MAE: escolaridade_mae
+    ESCOL_PAI: escolaridade_pai
+    TIPO_ESCOLA_EM: tipo_escola_origem
+    COR_RACA: raca_cor
+    GENERO_ALUNO: genero
+    TRABALHO_ATUAL: situacao_trabalho
+  categorias:
+    modalidade_ingresso:
+      "AC": "Ampla Concorrência"
+      "Ampla Concorrencia": "Ampla Concorrência"
+      "EP": "Cota Escola Pública"
+      "Cota Escola Publica": "Cota Escola Pública"
+      "PPI": "Cota PPI"
+      "COTA_PPI": "Cota PPI"
+      "QI": "Cota Quilombola/Indígena"
+      "Quilombola/Indigena": "Cota Quilombola/Indígena"
+      "PCD": "Cota PcD"
+      "Pessoa com Deficiência": "Cota PcD"
+    faixa_renda_familiar:
+      "ATÉ 1 SM": "Até 1 SM"
+      "<= 1 SM": "Até 1 SM"
+      "MAIS DE 1 A 1,5 SM": "Mais de 1 a 1,5 SM"
+      "1.0 - 1.5 SM": "Mais de 1 a 1,5 SM"
+      "MAIS DE 1,5 A 3 SM": "Mais de 1,5 a 3 SM"
+      "1.5 - 3.0 SM": "Mais de 1,5 a 3 SM"
+      "MAIS DE 3 A 5 SM": "Mais de 3 a 5 SM"
+      "3.0 - 5.0 SM": "Mais de 3 a 5 SM"
+      "ACIMA DE 5 SM": "Acima de 5 SM"
+      "> 5 SM": "Acima de 5 SM"
+    escolaridade_mae:
+      "SEM ESCOLARIDADE": "Sem escolaridade"
+      "FUNDAMENTAL INCOMPLETO": "Ensino Fundamental incompleto"
+      "FUNDAMENTAL COMPLETO": "Ensino Fundamental completo"
+      "MEDIO INCOMPLETO": "Ensino Médio incompleto"
+      "MÉDIO INCOMPLETO": "Ensino Médio incompleto"
+      "MEDIO COMPLETO": "Ensino Médio completo"
+      "MÉDIO COMPLETO": "Ensino Médio completo"
+      "SUPERIOR INCOMPLETO": "Ensino Superior incompleto"
+      "SUPERIOR COMPLETO / POS": "Ensino Superior completo ou pós-graduação"
+    escolaridade_pai:
+      "SEM ESCOLARIDADE": "Sem escolaridade"
+      "FUNDAMENTAL INCOMPLETO": "Ensino Fundamental incompleto"
+      "FUNDAMENTAL COMPLETO": "Ensino Fundamental completo"
+      "MEDIO INCOMPLETO": "Ensino Médio incompleto"
+      "MÉDIO INCOMPLETO": "Ensino Médio incompleto"
+      "MEDIO COMPLETO": "Ensino Médio completo"
+      "MÉDIO COMPLETO": "Ensino Médio completo"
+      "SUPERIOR INCOMPLETO": "Ensino Superior incompleto"
+      "SUPERIOR COMPLETO / POS": "Ensino Superior completo ou pós-graduação"
+    tipo_escola_origem:
+      "PUBLICA": "Pública"
+      "PÚBLICA": "Pública"
+      "PRIVADA S/ BOLSA": "Privada sem bolsa"
+      "PRIVADA C/ BOLSA": "Privada com bolsa"
+      "PUBLICA E PRIVADA": "Pública e privada"
+    raca_cor:
+      "PRETO(A)": "Preta"
+      "PARDO(A)": "Parda"
+      "BRANCO(A)": "Branca"
+      "AMARELO(A)": "Amarela"
+      "INDIGENA": "Indígena"
+      "NAO DECLARADA": "Não declarada"
+    genero:
+      "FEMININO": "Feminino"
+      "F": "Feminino"
+      "MASCULINO": "Masculino"
+      "M": "Masculino"
+      "NAO BINARIO": "Não binário"
+      "NB": "Não binário"
+      "PREFIRO NAO INFORMAR": "Prefiro não informar"
+    situacao_trabalho:
+      "NAO TRABALHA": "Não trabalha"
+      "ESTAGIO / BOLSA": "Estágio ou bolsa acadêmica"
+      "TRABALHO FORMAL": "Trabalho formal (CLT/estatutário)"
+      "TRABALHO INFORMAL": "Trabalho informal ou autônomo"
+
+PROPAAE:
+  colunas:
+    MATRICULA_ALUNO: matricula
+    ANO_REFERENCIA: ano_referencia
+    ACAO_PROPAAE: acao_permanencia
+    STATUS_ACAO: status_beneficio
+  categorias:
+    acao_permanencia:
+      "AUXILIO MORADIA": "Auxílio Moradia"
+      "AUXÍLIO MORADIA": "Auxílio Moradia"
+      "ALIMENTACAO / BANDEJAO": "Alimentação / Bandejão"
+      "RESTAURANTE UNIVERSITARIO": "Alimentação / Bandejão"
+      "AUXILIO TRANSPORTE": "Auxílio Transporte"
+      "AUXILIO CRECHE": "Auxílio-Creche"
+      "AUXÍLIO CRECHE": "Auxílio-Creche"
+      "BOLSA PERMANENCIA / APOIO PEDAGOGICO": "Bolsa Permanência / Apoio Pedagógico"
+      "MATERIAL DIDATICO / INCLUSAO DIGITAL": "Auxílio Material Didático / Inclusão Digital"
+    status_beneficio:
+      "ATIVO": "Ativo"
+      "Em vigor": "Ativo"
+      "CONCLUIDO": "Concluído"
+      "Finalizado": "Concluído"
+      "SUSPENSO": "Suspenso"
+      "INDEFERIDO": "Indeferido"

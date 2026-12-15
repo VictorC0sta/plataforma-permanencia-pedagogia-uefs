@@ -1,0 +1,23 @@
+# Dados sensíveis e intermediários
+data/raw/
+data/interim/
+data/processed/
+
+# Segredos e ambiente
+.env
+*.pem
+*.key
+
+# Ambientes e dependências
+.venv/
+node_modules/
+analise/renv/library/
+
+# Artefatos locais de build e cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+web/dist/

@@ -1,0 +1,141 @@
+{
+  "metadados": {
+    "tabela": "prograd_faixa_renda_familiar",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Até 1 SM",
+      "n": 35,
+      "percentual": 29.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Mais de 1 a 1,5 SM",
+      "n": 21,
+      "percentual": 17.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Mais de 1,5 a 3 SM",
+      "n": 36,
+      "percentual": 30.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Mais de 3 a 5 SM",
+      "n": 12,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Acima de 5 SM",
+      "n": 7,
+      "percentual": 5.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": 9,
+      "percentual": 7.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Até 1 SM",
+      "n": 36,
+      "percentual": 30.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Mais de 1 a 1,5 SM",
+      "n": 30,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Mais de 1,5 a 3 SM",
+      "n": 31,
+      "percentual": 25.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Mais de 3 a 5 SM",
+      "n": 12,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Até 1 SM",
+      "n": 35,
+      "percentual": 29.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Mais de 1 a 1,5 SM",
+      "n": 31,
+      "percentual": 25.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Mais de 1,5 a 3 SM",
+      "n": 27,
+      "percentual": 22.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Mais de 3 a 5 SM",
+      "n": 8,
+      "percentual": 6.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Acima de 5 SM",
+      "n": 11,
+      "percentual": 9.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": 8,
+      "percentual": 6.67,
+      "suprimido": false
+    }
+  ]
+}

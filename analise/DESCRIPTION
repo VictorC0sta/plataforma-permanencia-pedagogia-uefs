@@ -1,0 +1,12 @@
+Package: analisePermanencia
+Title: Relatorio de Permanencia Estudantil em Pedagogia
+Version: 0.1.0
+Description: Analise descritiva dos dados de permanencia estudantil da UEFS.
+License: MIT
+Imports:
+    jsonlite,
+    dplyr,
+    tidyr,
+    ggplot2,
+    knitr,
+    rmarkdown

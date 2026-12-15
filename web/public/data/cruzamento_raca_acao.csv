@@ -1,0 +1,62 @@
+ano,raca_cor,acao_permanencia,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Branca,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Branca,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Branca,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Indígena,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Não declarada,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Não declarada,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Não informado,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Alimentação / Bandejão,9,18.75,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Auxílio Moradia,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Parda,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Preta,Alimentação / Bandejão,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Preta,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Preta,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Preta,Auxílio Transporte,6,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Preta,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Amarela,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Branca,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Branca,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Branca,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Branca,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Indígena,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Indígena,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não declarada,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não informado,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não informado,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Auxílio Moradia,5,10.42,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Parda,Bolsa Permanência / Apoio Pedagógico,5,10.42,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Preta,Alimentação / Bandejão,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Preta,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Preta,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Preta,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Preta,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Amarela,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Amarela,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Branca,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Branca,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Branca,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Branca,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Branca,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Indígena,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Auxílio Transporte,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Parda,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Preta,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Preta,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Preta,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Preta,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Preta,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00

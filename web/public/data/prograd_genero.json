@@ -1,0 +1,120 @@
+{
+  "metadados": {
+    "tabela": "prograd_genero",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Feminino",
+      "n": 88,
+      "percentual": 73.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Masculino",
+      "n": 16,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não binário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Prefiro não informar",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": 10,
+      "percentual": 8.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Feminino",
+      "n": 95,
+      "percentual": 79.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Masculino",
+      "n": 16,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não binário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Prefiro não informar",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Feminino",
+      "n": 80,
+      "percentual": 66.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Masculino",
+      "n": 27,
+      "percentual": 22.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não binário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Prefiro não informar",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": 8,
+      "percentual": 6.67,
+      "suprimido": false
+    }
+  ]
+}

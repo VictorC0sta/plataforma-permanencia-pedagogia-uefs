@@ -1,0 +1,202 @@
+# Dicionário de dados canônico do pipeline de permanência estudantil (Pedagogia UEFS).
+# Fonte de verdade única para validação (schema.py), padronização e geração de sintéticos.
+versao: "1.0.0"
+
+fontes:
+  PROGRAD:
+    descricao: "Questionário Socioeconômico e perfil de ingresso (CSA/PROGRAD - Pedagogia UEFS)"
+    variaveis:
+      - nome_padronizado: matricula
+        # SUPOSIÇÃO: Nome e formato da variável identificadora na base da CSA/PROGRAD.
+        pergunta_original: "Número de matrícula institucional da/o estudante"
+        tipo: string
+        categorias: null
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: identificadora
+        nullable: false
+
+      - nome_padronizado: ano_ingresso
+        # SUPOSIÇÃO: Coluna de ano de ingresso disponibilizada pela PROGRAD.
+        pergunta_original: "Ano de ingresso no curso de Pedagogia"
+        tipo: int
+        categorias: null
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: false
+
+      - nome_padronizado: modalidade_ingresso
+        # SUPOSIÇÃO: Categorias consolidadas a partir das reservas de vagas da UEFS (ampla concorrência, escola pública, PPI, quilombola/indígena e PcD).
+        pergunta_original: "Modalidade/categoria de ingresso na graduação"
+        tipo: category
+        categorias:
+          - "Ampla Concorrência"
+          - "Cota Escola Pública"
+          - "Cota PPI"
+          - "Cota Quilombola/Indígena"
+          - "Cota PcD"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: sensivel
+        nullable: false
+
+      - nome_padronizado: faixa_renda_familiar
+        # SUPOSIÇÃO: Texto da pergunta e faixas de renda familiar em salários mínimos do questionário CSA/PROGRAD.
+        pergunta_original: "Qual a renda mensal bruta total da sua família (em salários mínimos)?"
+        tipo: category
+        categorias:
+          - "Até 1 SM"
+          - "Mais de 1 a 1,5 SM"
+          - "Mais de 1,5 a 3 SM"
+          - "Mais de 3 a 5 SM"
+          - "Acima de 5 SM"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: sensivel
+        nullable: true
+
+      - nome_padronizado: escolaridade_mae
+        # SUPOSIÇÃO: Texto da pergunta e níveis de escolaridade materna do questionário CSA/PROGRAD.
+        pergunta_original: "Qual o nível máximo de escolaridade concluído pela sua mãe ou responsável feminina?"
+        tipo: category
+        categorias:
+          - "Sem escolaridade"
+          - "Ensino Fundamental incompleto"
+          - "Ensino Fundamental completo"
+          - "Ensino Médio incompleto"
+          - "Ensino Médio completo"
+          - "Ensino Superior incompleto"
+          - "Ensino Superior completo ou pós-graduação"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: escolaridade_pai
+        # SUPOSIÇÃO: Texto da pergunta e níveis de escolaridade paterna do questionário CSA/PROGRAD.
+        pergunta_original: "Qual o nível máximo de escolaridade concluído pelo seu pai ou responsável masculino?"
+        tipo: category
+        categorias:
+          - "Sem escolaridade"
+          - "Ensino Fundamental incompleto"
+          - "Ensino Fundamental completo"
+          - "Ensino Médio incompleto"
+          - "Ensino Médio completo"
+          - "Ensino Superior incompleto"
+          - "Ensino Superior completo ou pós-graduação"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: tipo_escola_origem
+        # SUPOSIÇÃO: Categorias de tipo de escola onde cursou o Ensino Médio.
+        pergunta_original: "Em que tipo de escola você cursou a maior parte do Ensino Médio?"
+        tipo: category
+        categorias:
+          - "Pública"
+          - "Privada sem bolsa"
+          - "Privada com bolsa"
+          - "Pública e privada"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: raca_cor
+        # SUPOSIÇÃO: Categorias de autodeclaração étnico-racial segundo padrão IBGE adotado no questionário.
+        pergunta_original: "Como você se autodeclara quanto à raça/cor?"
+        tipo: category
+        categorias:
+          - "Preta"
+          - "Parda"
+          - "Branca"
+          - "Amarela"
+          - "Indígena"
+          - "Não declarada"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: sensivel
+        nullable: true
+
+      - nome_padronizado: genero
+        # SUPOSIÇÃO: Opções de identidade de gênero no questionário socioeconômico da UEFS.
+        pergunta_original: "Com qual gênero você se identifica?"
+        tipo: category
+        categorias:
+          - "Feminino"
+          - "Masculino"
+          - "Não binário"
+          - "Prefiro não informar"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: sensivel
+        nullable: true
+
+      - nome_padronizado: situacao_trabalho
+        # SUPOSIÇÃO: Categorias de situação laboral/ocupacional das/os estudantes.
+        pergunta_original: "Qual é a sua situação atual de trabalho ou ocupação?"
+        tipo: category
+        categorias:
+          - "Não trabalha"
+          - "Estágio ou bolsa acadêmica"
+          - "Trabalho formal (CLT/estatutário)"
+          - "Trabalho informal ou autônomo"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+  PROPAAE:
+    descricao: "Registros de acesso às ações de permanência estudantil (PROPAAE - Resolução Consepe nº 050/2018)"
+    variaveis:
+      - nome_padronizado: matricula
+        # SUPOSIÇÃO: Identificador institucional para cruzamento com a base da PROGRAD.
+        pergunta_original: "Número de matrícula institucional da/o estudante beneficiária/o"
+        tipo: string
+        categorias: null
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROPAAE
+        sensibilidade: identificadora
+        nullable: false
+
+      - nome_padronizado: ano_referencia
+        # SUPOSIÇÃO: Ano letivo de referência do registro de auxílio/bolsa na PROPAAE.
+        pergunta_original: "Ano de referência do acesso à ação de permanência"
+        tipo: int
+        categorias: null
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROPAAE
+        sensibilidade: publica
+        nullable: false
+
+      - nome_padronizado: acao_permanencia
+        # SUPOSIÇÃO: Nomenclatura padronizada das modalidades previstas no Art. 4º da Resolução Consepe nº 050/2018 da UEFS.
+        pergunta_original: "Modalidade/ação de permanência estudantil acessada (Art. 4º Resolução Consepe nº 050/2018)"
+        tipo: category
+        categorias:
+          - "Auxílio Moradia"
+          - "Alimentação / Bandejão"
+          - "Auxílio Transporte"
+          - "Auxílio-Creche"
+          - "Bolsa Permanência / Apoio Pedagógico"
+          - "Auxílio Material Didático / Inclusão Digital"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROPAAE
+        sensibilidade: sensivel
+        nullable: false
+
+      - nome_padronizado: status_beneficio
+        # SUPOSIÇÃO: Estados administrativos possíveis para um benefício concedido/solicitado na PROPAAE.
+        pergunta_original: "Situação atual do benefício ou solicitação na PROPAAE"
+        tipo: category
+        categorias:
+          - "Ativo"
+          - "Concluído"
+          - "Suspenso"
+          - "Indeferido"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROPAAE
+        sensibilidade: sensivel
+        nullable: true

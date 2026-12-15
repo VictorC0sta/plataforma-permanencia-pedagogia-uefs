@@ -1,0 +1,56 @@
+ano,tipo_escola_origem,modalidade_ingresso,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Não informado,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Não informado,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada com bolsa,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada com bolsa,Cota Escola Pública,6,5.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada com bolsa,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada com bolsa,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada sem bolsa,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada sem bolsa,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada sem bolsa,Cota PPI,5,4.17,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Privada sem bolsa,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública,Ampla Concorrência,30,25.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública,Cota Escola Pública,17,14.17,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública,Cota PPI,25,20.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública e privada,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública e privada,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Pública e privada,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não informado,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não informado,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Não informado,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada com bolsa,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada com bolsa,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada com bolsa,Cota PPI,6,5.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada com bolsa,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada com bolsa,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada sem bolsa,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada sem bolsa,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada sem bolsa,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Privada sem bolsa,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública,Ampla Concorrência,25,20.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública,Cota Escola Pública,19,15.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública,Cota PPI,37,30.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Pública e privada,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Não informado,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada com bolsa,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada com bolsa,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada com bolsa,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada com bolsa,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada sem bolsa,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada sem bolsa,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Privada sem bolsa,Cota PPI,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública,Ampla Concorrência,15,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública,Cota Escola Pública,30,25.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública,Cota PPI,32,26.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública,Cota PcD,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública e privada,Ampla Concorrência,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública e privada,Cota Escola Pública,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública e privada,Cota PPI,5,4.17,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Pública e privada,Cota Quilombola/Indígena,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00

@@ -1,0 +1,471 @@
+{
+  "metadados": {
+    "tabela": "propaae_acao_status",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Ativo",
+      "n": 11,
+      "percentual": 18.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Ativo",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Ativo",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Ativo",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Ativo",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Concluído",
+      "n": 5,
+      "percentual": 8.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Ativo",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Ativo",
+      "n": 10,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Ativo",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Ativo",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Alimentação / Bandejão",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Ativo",
+      "n": 8,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Concluído",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Moradia",
+      "status_beneficio": "Suspenso",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Ativo",
+      "n": 9,
+      "percentual": 15.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Concluído",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio Transporte",
+      "status_beneficio": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Auxílio-Creche",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Ativo",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "status_beneficio": "Indeferido",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

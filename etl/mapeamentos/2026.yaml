@@ -1,0 +1,101 @@
+# Mapeamento de colunas e categorias brutas para o ano de 2026.
+# SUPOSIÇÃO: Nomes de colunas e grafias brutas simuladas para 2026 (formato snake_case com pequenas variações).
+ano: 2026
+
+PROGRAD:
+  colunas:
+    matricula: matricula
+    ano_ingresso: ano_ingresso
+    modalidade_cota: modalidade_ingresso
+    renda_familiar: faixa_renda_familiar
+    mae_escolaridade: escolaridade_mae
+    pai_escolaridade: escolaridade_pai
+    escola_origem: tipo_escola_origem
+    raca_cor: raca_cor
+    genero: genero
+    situacao_trabalho: situacao_trabalho
+  categorias:
+    modalidade_ingresso:
+      "ampla_concorrencia": "Ampla Concorrência"
+      "Ampla concorrência": "Ampla Concorrência"
+      "escola_publica": "Cota Escola Pública"
+      "Cota escola pública": "Cota Escola Pública"
+      "ppi": "Cota PPI"
+      "Cota ppi": "Cota PPI"
+      "quilombola_indigena": "Cota Quilombola/Indígena"
+      "Cota quilombola/indígena": "Cota Quilombola/Indígena"
+      "pcd": "Cota PcD"
+      "Cota pcd": "Cota PcD"
+    faixa_renda_familiar:
+      "ate_1_sm": "Até 1 SM"
+      "Até 1 sm": "Até 1 SM"
+      "1_a_1_5_sm": "Mais de 1 a 1,5 SM"
+      "Mais de 1 a 1.5 SM": "Mais de 1 a 1,5 SM"
+      "1_5_a_3_sm": "Mais de 1,5 a 3 SM"
+      "Mais de 1.5 a 3 SM": "Mais de 1,5 a 3 SM"
+      "3_a_5_sm": "Mais de 3 a 5 SM"
+      "acima_5_sm": "Acima de 5 SM"
+    escolaridade_mae:
+      "sem_escolaridade": "Sem escolaridade"
+      "fundamental_incompleto": "Ensino Fundamental incompleto"
+      "fundamental_completo": "Ensino Fundamental completo"
+      "medio_incompleto": "Ensino Médio incompleto"
+      "medio_completo": "Ensino Médio completo"
+      "superior_incompleto": "Ensino Superior incompleto"
+      "superior_completo_pos": "Ensino Superior completo ou pós-graduação"
+    escolaridade_pai:
+      "sem_escolaridade": "Sem escolaridade"
+      "fundamental_incompleto": "Ensino Fundamental incompleto"
+      "fundamental_completo": "Ensino Fundamental completo"
+      "medio_incompleto": "Ensino Médio incompleto"
+      "medio_completo": "Ensino Médio completo"
+      "superior_incompleto": "Ensino Superior incompleto"
+      "superior_completo_pos": "Ensino Superior completo ou pós-graduação"
+    tipo_escola_origem:
+      "publica": "Pública"
+      "privada_sem_bolsa": "Privada sem bolsa"
+      "privada_com_bolsa": "Privada com bolsa"
+      "publica_e_privada": "Pública e privada"
+    raca_cor:
+      "preta": "Preta"
+      "parda": "Parda"
+      "branca": "Branca"
+      "amarela": "Amarela"
+      "indigena": "Indígena"
+      "nao_declarada": "Não declarada"
+    genero:
+      "feminino": "Feminino"
+      "masculino": "Masculino"
+      "nao_binario": "Não binário"
+      "prefiro_nao_informar": "Prefiro não informar"
+    situacao_trabalho:
+      "nao_trabalha": "Não trabalha"
+      "estagio_ou_bolsa": "Estágio ou bolsa acadêmica"
+      "trabalho_formal": "Trabalho formal (CLT/estatutário)"
+      "trabalho_informal": "Trabalho informal ou autônomo"
+
+PROPAAE:
+  colunas:
+    matricula: matricula
+    ano_referencia: ano_referencia
+    acao_permanencia: acao_permanencia
+    status_beneficio: status_beneficio
+  categorias:
+    acao_permanencia:
+      "auxilio_moradia": "Auxílio Moradia"
+      "Auxílio moradia": "Auxílio Moradia"
+      "alimentacao_bandejao": "Alimentação / Bandejão"
+      "Alimentação/Bandejão": "Alimentação / Bandejão"
+      "auxilio_transporte": "Auxílio Transporte"
+      "Auxílio transporte": "Auxílio Transporte"
+      "auxilio_creche": "Auxílio-Creche"
+      "Auxílio creche": "Auxílio-Creche"
+      "bolsa_permanencia_apoio": "Bolsa Permanência / Apoio Pedagógico"
+      "Bolsa permanência": "Bolsa Permanência / Apoio Pedagógico"
+      "material_didatico_inclusao_digital": "Auxílio Material Didático / Inclusão Digital"
+      "Auxílio material didático": "Auxílio Material Didático / Inclusão Digital"
+    status_beneficio:
+      "ativo": "Ativo"
+      "concluido": "Concluído"
+      "suspenso": "Suspenso"
+      "indeferido": "Indeferido"

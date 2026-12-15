@@ -1,0 +1,463 @@
+{
+  "metadados": {
+    "tabela": "cruzamento_modalidade_acao",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 8,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Alimentação / Bandejão",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Moradia",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Transporte",
+      "n": 7,
+      "percentual": 14.58,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio-Creche",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Bolsa Permanência / Apoio Pedagógico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "acao_permanencia": "Auxílio Material Didático / Inclusão Digital",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

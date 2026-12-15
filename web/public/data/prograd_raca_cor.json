@@ -1,0 +1,162 @@
+{
+  "metadados": {
+    "tabela": "prograd_raca_cor",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Preta",
+      "n": 33,
+      "percentual": 27.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Parda",
+      "n": 54,
+      "percentual": 45.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Branca",
+      "n": 15,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Amarela",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não declarada",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Preta",
+      "n": 40,
+      "percentual": 33.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Parda",
+      "n": 50,
+      "percentual": 41.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Branca",
+      "n": 17,
+      "percentual": 14.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Amarela",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não declarada",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": 7,
+      "percentual": 5.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Preta",
+      "n": 23,
+      "percentual": 19.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Parda",
+      "n": 46,
+      "percentual": 38.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Branca",
+      "n": 27,
+      "percentual": 22.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Amarela",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Indígena",
+      "n": 7,
+      "percentual": 5.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não declarada",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": 13,
+      "percentual": 10.83,
+      "suprimido": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+ano,modalidade_ingresso,acao_permanencia,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Ampla Concorrência,Alimentação / Bandejão,8,16.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Ampla Concorrência,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Ampla Concorrência,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Ampla Concorrência,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Ampla Concorrência,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Escola Pública,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Escola Pública,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Escola Pública,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Escola Pública,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Escola Pública,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PPI,Alimentação / Bandejão,6,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PPI,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PPI,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PPI,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PPI,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PcD,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PcD,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PcD,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota PcD,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Quilombola/Indígena,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Cota Quilombola/Indígena,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Ampla Concorrência,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Ampla Concorrência,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Ampla Concorrência,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Ampla Concorrência,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Ampla Concorrência,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota Escola Pública,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota Escola Pública,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota Escola Pública,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota Escola Pública,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota Escola Pública,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Alimentação / Bandejão,6,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Auxílio Moradia,6,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Auxílio Transporte,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PPI,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Cota PcD,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Ampla Concorrência,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Ampla Concorrência,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Ampla Concorrência,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Ampla Concorrência,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Ampla Concorrência,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Escola Pública,Alimentação / Bandejão,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Escola Pública,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Escola Pública,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Escola Pública,Auxílio Transporte,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Escola Pública,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Alimentação / Bandejão,6,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Auxílio Moradia,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Auxílio Transporte,7,14.58,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PPI,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota PcD,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Cota Quilombola/Indígena,Auxílio Material Didático / Inclusão Digital,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00

@@ -1,0 +1,322 @@
+---
+title: "Análise de Permanência Estudantil em Pedagogia — UEFS"
+lang: pt-BR
+format:
+  html:
+    toc: true
+    code-fold: true
+execute:
+  echo: false
+  warning: false
+---
+
+```{r}
+library(jsonlite)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(knitr)
+
+diretorio_dados <- file.path("..", "web", "public", "data")
+arquivo_manifesto <- file.path(diretorio_dados, "manifesto.json")
+
+if (!file.exists(arquivo_manifesto)) {
+  stop("Arquivo não encontrado: ", arquivo_manifesto)
+}
+
+manifesto <- jsonlite::fromJSON(arquivo_manifesto, simplifyVector = TRUE)
+
+ler_tabela <- function(nome_arquivo) {
+  caminho <- file.path(diretorio_dados, nome_arquivo)
+  if (!file.exists(caminho)) {
+    stop("Arquivo não encontrado: ", caminho)
+  }
+
+  conteudo <- jsonlite::fromJSON(caminho, simplifyDataFrame = TRUE)
+  if (is.null(conteudo$dados)) {
+    stop("O arquivo não contém o campo 'dados': ", caminho)
+  }
+
+  as.data.frame(conteudo$dados, stringsAsFactors = FALSE)
+}
+
+arquivos <- c(
+  prograd_modalidade_ingresso = "prograd_modalidade_ingresso.json",
+  prograd_faixa_renda_familiar = "prograd_faixa_renda_familiar.json",
+  propae_acao_permanencia = "propaae_acao_permanencia.json",
+  cruzamento_modalidade_acao = "cruzamento_modalidade_acao.json",
+  cruzamento_renda_acao = "cruzamento_renda_acao.json",
+  cruzamento_raca_acao = "cruzamento_raca_acao.json"
+)
+tabelas <- lapply(arquivos, ler_tabela)
+
+contar_omitidas <- function(dados) {
+  if (!all(c("suprimido", "n") %in% names(dados))) {
+    return(0L)
+  }
+
+  sum(dados$suprimido == TRUE | is.na(dados$n), na.rm = TRUE)
+}
+
+nota_privacidade <- function(dados) {
+  omitidas <- contar_omitidas(dados)
+  if (omitidas > 0) {
+    paste0(
+      "Nota de privacidade: ",
+      omitidas,
+      " célula(s) omitida(s) por supressão de valores pequenos ou ausentes."
+    )
+  } else {
+    "Nenhuma célula foi omitida por supressão de privacidade nesta tabela."
+  }
+}
+
+resumo_descritivo <- function(dados, nome) {
+  anos <- if ("ano" %in% names(dados)) {
+    paste(sort(unique(stats::na.omit(dados$ano))), collapse = ", ")
+  } else {
+    "Não informado"
+  }
+
+  data.frame(
+    Tabela = nome,
+    Registros = nrow(dados),
+    Anos = anos,
+    Celulas_omitidas = contar_omitidas(dados),
+    check.names = FALSE
+  )
+}
+
+tabelas_descritivas <- dplyr::bind_rows(
+  lapply(names(tabelas), function(nome) resumo_descritivo(tabelas[[nome]], nome))
+)
+
+frequencias_descritivas <- function(dados) {
+  dimensoes <- setdiff(names(dados), c("n", "percentual", "suprimido"))
+  publicados <- dados
+  if (all(c("suprimido", "n") %in% names(publicados))) {
+    publicados <- publicados %>%
+      dplyr::filter(!(suprimido == TRUE | is.na(n)))
+  }
+
+  if (length(dimensoes) == 0) {
+    return(data.frame(Registros = nrow(publicados)))
+  }
+
+  agrupado <- publicados %>%
+    dplyr::group_by(dplyr::across(dplyr::all_of(dimensoes))) %>%
+    dplyr::summarise(
+      total_publicado = if ("n" %in% names(publicados)) {
+        sum(.data$n, na.rm = TRUE)
+      } else {
+        dplyr::n()
+      },
+      .groups = "drop"
+    )
+
+  agrupado
+}
+
+dimensao_cruzamento <- function(dados) {
+  dimensoes <- setdiff(
+    names(dados),
+    c("ano", "acao_permanencia", "n", "percentual", "suprimido")
+  )
+  if (length(dimensoes) == 0 || !"acao_permanencia" %in% names(dados)) {
+    stop("Não foi possível identificar as dimensões da tabela cruzada.")
+  }
+  dimensoes[[1]]
+}
+
+montar_contingencia <- function(dados, dimensao, ano) {
+  dados_ano <- dados %>% dplyr::filter(.data$ano == ano)
+  publicados <- dados_ano %>%
+    dplyr::filter(!(suprimido == TRUE | is.na(n)))
+
+  if (nrow(publicados) == 0) {
+    return(NULL)
+  }
+
+  contingencia <- stats::xtabs(
+    stats::as.formula(paste("n ~", dimensao, "+ acao_permanencia")),
+    data = publicados
+  )
+  contingencia <- as.matrix(contingencia)
+  contingencia <- contingencia[
+    rowSums(contingencia) > 0,
+    colSums(contingencia) > 0,
+    drop = FALSE
+  ]
+
+  if (nrow(contingencia) == 0 || ncol(contingencia) == 0) {
+    return(NULL)
+  }
+  contingencia
+}
+
+resultados_qui_quadrado <- function(dados, dimensao) {
+  anos <- sort(unique(stats::na.omit(dados$ano)))
+  resultados <- lapply(anos, function(ano) {
+    contingencia <- montar_contingencia(dados, dimensao, ano)
+
+    if (is.null(contingencia) || nrow(contingencia) < 2 ||
+        ncol(contingencia) < 2 || sum(contingencia) == 0) {
+      return(data.frame(
+        Ano = ano,
+        Qui_quadrado = NA_real_,
+        gl = NA_real_,
+        p_valor = NA_real_,
+        V_Cramer = NA_real_,
+        Resultado = "Dados liberados insuficientes para o teste"
+      ))
+    }
+
+    teste <- stats::chisq.test(contingencia, correct = FALSE)
+    v_cramer <- sqrt(
+      unname(teste$statistic) /
+        (sum(contingencia) * min(nrow(contingencia) - 1, ncol(contingencia) - 1))
+    )
+
+    data.frame(
+      Ano = ano,
+      Qui_quadrado = unname(teste$statistic),
+      gl = unname(teste$parameter),
+      p_valor = teste$p.value,
+      V_Cramer = v_cramer,
+      Resultado = "Teste realizado"
+    )
+  })
+
+  dplyr::bind_rows(resultados)
+}
+```
+
+## Dados e cobertura
+
+O manifesto informa a versão do esquema **`r manifesto$versao_esquema`**, o limiar de supressão **`r manifesto$limiar_supressao`** e os anos disponíveis **`r paste(manifesto$anos_disponiveis, collapse = ", ")`**.
+
+```{r}
+knitr::kable(tabelas_descritivas, caption = "Cobertura e registros por tabela")
+```
+
+## Tabelas descritivas
+
+As frequências abaixo consideram apenas células publicadas. Quando houver supressões, a nota de privacidade é apresentada junto à tabela.
+
+### Modalidade de ingresso (PROGRAD)
+
+`r nota_privacidade(tabelas$prograd_modalidade_ingresso)`
+
+```{r}
+knitr::kable(
+  frequencias_descritivas(tabelas$prograd_modalidade_ingresso),
+  caption = "Distribuição por modalidade de ingresso"
+)
+```
+
+### Faixa de renda familiar (PROGRAD)
+
+`r nota_privacidade(tabelas$prograd_faixa_renda_familiar)`
+
+```{r}
+knitr::kable(
+  frequencias_descritivas(tabelas$prograd_faixa_renda_familiar),
+  caption = "Distribuição por faixa de renda familiar"
+)
+```
+
+### Ações de permanência (PROPAE)
+
+`r nota_privacidade(tabelas$propae_acao_permanencia)`
+
+```{r}
+knitr::kable(
+  frequencias_descritivas(tabelas$propae_acao_permanencia),
+  caption = "Distribuição das ações de permanência"
+)
+```
+
+## Associação entre características e ações de permanência
+
+Para cada cruzamento e ano, as células com `suprimido == TRUE` ou `is.na(n)` são removidas explicitamente antes da construção da contingência e do teste qui-quadrado. O V de Cramér é calculado a partir da estatística qui-quadrado e do total publicado.
+
+### Modalidade de ingresso × ação de permanência
+
+`r nota_privacidade(tabelas$cruzamento_modalidade_acao)`
+
+```{r, results='asis'}
+dados <- tabelas$cruzamento_modalidade_acao
+dimensao <- dimensao_cruzamento(dados)
+anos <- sort(unique(stats::na.omit(dados$ano)))
+
+for (ano in anos) {
+  contingencia <- montar_contingencia(dados, dimensao, ano)
+  cat("\n\n**Contingência — ", ano, "**\n\n", sep = "")
+  if (is.null(contingencia)) {
+    cat("Não há células publicadas suficientes para exibir a tabela.\n\n")
+  } else {
+    print(knitr::kable(as.data.frame.matrix(contingencia)))
+    cat("\n\n")
+  }
+}
+
+knitr::kable(
+  resultados_qui_quadrado(dados, dimensao),
+  digits = 4,
+  caption = "Qui-quadrado e V de Cramér por ano"
+)
+```
+
+### Faixa de renda familiar × ação de permanência
+
+`r nota_privacidade(tabelas$cruzamento_renda_acao)`
+
+```{r, results='asis'}
+dados <- tabelas$cruzamento_renda_acao
+dimensao <- dimensao_cruzamento(dados)
+anos <- sort(unique(stats::na.omit(dados$ano)))
+
+for (ano in anos) {
+  contingencia <- montar_contingencia(dados, dimensao, ano)
+  cat("\n\n**Contingência — ", ano, "**\n\n", sep = "")
+  if (is.null(contingencia)) {
+    cat("Não há células publicadas suficientes para exibir a tabela.\n\n")
+  } else {
+    print(knitr::kable(as.data.frame.matrix(contingencia)))
+    cat("\n\n")
+  }
+}
+
+knitr::kable(
+  resultados_qui_quadrado(dados, dimensao),
+  digits = 4,
+  caption = "Qui-quadrado e V de Cramér por ano"
+)
+```
+
+### Raça/cor × ação de permanência
+
+`r nota_privacidade(tabelas$cruzamento_raca_acao)`
+
+```{r, results='asis'}
+dados <- tabelas$cruzamento_raca_acao
+dimensao <- dimensao_cruzamento(dados)
+anos <- sort(unique(stats::na.omit(dados$ano)))
+
+for (ano in anos) {
+  contingencia <- montar_contingencia(dados, dimensao, ano)
+  cat("\n\n**Contingência — ", ano, "**\n\n", sep = "")
+  if (is.null(contingencia)) {
+    cat("Não há células publicadas suficientes para exibir a tabela.\n\n")
+  } else {
+    print(knitr::kable(as.data.frame.matrix(contingencia)))
+    cat("\n\n")
+  }
+}
+
+knitr::kable(
+  resultados_qui_quadrado(dados, dimensao),
+  digits = 4,
+  caption = "Qui-quadrado e V de Cramér por ano"
+)
+```

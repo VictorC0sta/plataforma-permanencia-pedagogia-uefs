@@ -1,0 +1,120 @@
+{
+  "metadados": {
+    "tabela": "prograd_modalidade_ingresso",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Ampla Concorrência",
+      "n": 39,
+      "percentual": 32.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Cota Escola Pública",
+      "n": 30,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Cota PPI",
+      "n": 38,
+      "percentual": 31.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Cota Quilombola/Indígena",
+      "n": 7,
+      "percentual": 5.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Cota PcD",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Ampla Concorrência",
+      "n": 28,
+      "percentual": 23.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Cota Escola Pública",
+      "n": 27,
+      "percentual": 22.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Cota PPI",
+      "n": 53,
+      "percentual": 44.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Cota Quilombola/Indígena",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Cota PcD",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Ampla Concorrência",
+      "n": 26,
+      "percentual": 21.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Cota Escola Pública",
+      "n": 42,
+      "percentual": 35.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Cota PPI",
+      "n": 46,
+      "percentual": 38.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

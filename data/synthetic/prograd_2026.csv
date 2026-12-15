@@ -1,0 +1,121 @@
+matricula,ano_ingresso,modalidade_cota,renda_familiar,mae_escolaridade,pai_escolaridade,escola_origem,raca_cor,genero,situacao_trabalho
+202610001,2026,Cota escola pública,"Mais de 1 a 1,5 SM",Ensino Fundamental completo,Ensino Superior completo ou pós-graduação,Pública,parda,Feminino,trabalho_informal
+202610002,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Fundamental incompleto,Ensino Fundamental incompleto,Pública,Parda,Feminino,Não trabalha
+202610003,2026,Cota Escola Pública,Mais de 1.5 a 3 SM,Ensino Fundamental completo,superior_completo_pos,Pública,,masculino,Estágio ou bolsa acadêmica
+202610004,2026,Cota PPI,"Mais de 1,5 a 3 SM",medio_completo,Ensino Fundamental completo,Pública,Parda,Masculino,Estágio ou bolsa acadêmica
+202610005,2026,Ampla Concorrência,Mais de 3 a 5 SM,fundamental_completo,Ensino Médio incompleto,Pública,Preta,feminino,estagio_ou_bolsa
+202610006,2026,escola_publica,Mais de 1 a 1.5 SM,Ensino Fundamental incompleto,Ensino Médio incompleto,Privada com bolsa,Parda,feminino,trabalho_informal
+202610007,2026,Cota PPI,Até 1 SM,superior_completo_pos,fundamental_incompleto,Pública,Parda,Feminino,Não trabalha
+202610008,2026,Ampla concorrência,ate_1_sm,Ensino Superior completo ou pós-graduação,,publica,parda,Feminino,Estágio ou bolsa acadêmica
+202610009,2026,Cota Escola Pública,1_5_a_3_sm,medio_incompleto,Ensino Superior completo ou pós-graduação,publica,Não declarada,feminino,Estágio ou bolsa acadêmica
+202610010,2026,Cota PPI,1_a_1_5_sm,Ensino Fundamental completo,superior_completo_pos,privada_com_bolsa,,Feminino,Trabalho informal ou autônomo
+202610011,2026,Cota PPI,"Mais de 1 a 1,5 SM",Sem escolaridade,superior_completo_pos,Pública,Parda,Feminino,estagio_ou_bolsa
+202610012,2026,Cota PPI,"Mais de 1 a 1,5 SM",Sem escolaridade,Ensino Médio completo,Pública,Preta,Feminino,Trabalho informal ou autônomo
+202610013,2026,Cota PPI,,Ensino Fundamental completo,Ensino Médio incompleto,privada_com_bolsa,,Feminino,trabalho_informal
+202610014,2026,Ampla Concorrência,"Mais de 1,5 a 3 SM",superior_completo_pos,Ensino Superior incompleto,publica,Branca,,nao_trabalha
+202610015,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",superior_incompleto,sem_escolaridade,Pública e privada,amarela,,Trabalho informal ou autônomo
+202610016,2026,Cota Quilombola/Indígena,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Ensino Superior incompleto,Pública,Branca,feminino,Trabalho informal ou autônomo
+202610017,2026,Cota PPI,"Mais de 1,5 a 3 SM",,Ensino Médio incompleto,Pública,Preta,masculino,Não trabalha
+202610018,2026,Cota ppi,,Ensino Médio incompleto,medio_completo,Pública e privada,Parda,Prefiro não informar,Estágio ou bolsa acadêmica
+202610019,2026,Cota escola pública,1_a_1_5_sm,Ensino Fundamental incompleto,,publica,Branca,Feminino,Não trabalha
+202610020,2026,Cota escola pública,Acima de 5 SM,Ensino Fundamental completo,fundamental_completo,Pública,parda,,Estágio ou bolsa acadêmica
+202610021,2026,Ampla Concorrência,Até 1 SM,fundamental_incompleto,sem_escolaridade,Pública,Parda,Feminino,nao_trabalha
+202610022,2026,ppi,Mais de 1.5 a 3 SM,superior_completo_pos,Ensino Fundamental completo,Privada sem bolsa,parda,Não binário,trabalho_formal
+202610023,2026,ppi,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Ensino Fundamental completo,Privada com bolsa,parda,Feminino,Não trabalha
+202610024,2026,Cota escola pública,1_a_1_5_sm,Ensino Médio completo,fundamental_incompleto,,Parda,feminino,Estágio ou bolsa acadêmica
+202610025,2026,Ampla Concorrência,Até 1 SM,,Ensino Fundamental incompleto,publica_e_privada,Preta,Feminino,Não trabalha
+202610026,2026,Cota Escola Pública,"Mais de 1 a 1,5 SM",Ensino Superior completo ou pós-graduação,medio_completo,Pública,branca,feminino,trabalho_formal
+202610027,2026,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Médio completo,Ensino Fundamental completo,Pública,indigena,feminino,Estágio ou bolsa acadêmica
+202610028,2026,ppi,3_a_5_sm,,Ensino Superior incompleto,Pública,Branca,masculino,Estágio ou bolsa acadêmica
+202610029,2026,Cota PPI,"Mais de 1 a 1,5 SM",,Sem escolaridade,,parda,masculino,Não trabalha
+202610030,2026,Ampla Concorrência,Até 1 SM,Ensino Superior completo ou pós-graduação,Ensino Médio completo,Privada com bolsa,preta,feminino,Não trabalha
+202610031,2026,ppi,"Mais de 1 a 1,5 SM",Ensino Médio incompleto,Ensino Fundamental incompleto,publica,parda,feminino,Estágio ou bolsa acadêmica
+202610032,2026,Cota PcD,Mais de 1 a 1.5 SM,Ensino Fundamental incompleto,Ensino Médio incompleto,Pública,branca,Feminino,trabalho_informal
+202610033,2026,Ampla Concorrência,ate_1_sm,superior_completo_pos,medio_incompleto,Pública,parda,Masculino,Não trabalha
+202610034,2026,Cota Escola Pública,"Mais de 1 a 1,5 SM",Sem escolaridade,medio_completo,privada_sem_bolsa,Indígena,feminino,Estágio ou bolsa acadêmica
+202610035,2026,Cota Escola Pública,"Mais de 1 a 1,5 SM",Ensino Fundamental completo,Ensino Fundamental completo,Pública e privada,parda,Feminino,nao_trabalha
+202610036,2026,ampla_concorrencia,Até 1 SM,medio_incompleto,medio_incompleto,Pública,Parda,feminino,Trabalho formal (CLT/estatutário)
+202610037,2026,Cota Escola Pública,,fundamental_completo,Ensino Fundamental incompleto,Pública,Branca,Feminino,Não trabalha
+202610038,2026,Cota PPI,"Mais de 1 a 1,5 SM",medio_incompleto,medio_incompleto,Pública,Preta,Feminino,Estágio ou bolsa acadêmica
+202610039,2026,Ampla concorrência,1_5_a_3_sm,Ensino Fundamental incompleto,Ensino Fundamental completo,Pública,Indígena,,Não trabalha
+202610040,2026,Ampla Concorrência,"Mais de 1 a 1,5 SM",Sem escolaridade,medio_completo,Pública e privada,Parda,masculino,
+202610041,2026,Cota PPI,Até 1 sm,sem_escolaridade,Ensino Médio incompleto,Pública,Preta,Masculino,nao_trabalha
+202610042,2026,Cota Escola Pública,acima_5_sm,Ensino Fundamental incompleto,Ensino Superior incompleto,Pública,Preta,Masculino,Não trabalha
+202610043,2026,Cota PPI,1_a_1_5_sm,Ensino Superior completo ou pós-graduação,fundamental_completo,,Branca,Feminino,Estágio ou bolsa acadêmica
+202610044,2026,Cota PPI,ate_1_sm,Ensino Médio completo,,Pública,Parda,Feminino,Trabalho informal ou autônomo
+202610045,2026,Cota PPI,Mais de 1.5 a 3 SM,Ensino Médio incompleto,Ensino Fundamental incompleto,Pública e privada,Branca,Feminino,Estágio ou bolsa acadêmica
+202610046,2026,Cota ppi,Até 1 sm,Ensino Fundamental completo,sem_escolaridade,Pública,branca,feminino,trabalho_informal
+202610047,2026,Cota PPI,"Mais de 1,5 a 3 SM",Ensino Médio completo,medio_incompleto,Pública,Parda,Feminino,Estágio ou bolsa acadêmica
+202610048,2026,ppi,"Mais de 1,5 a 3 SM",sem_escolaridade,Ensino Superior incompleto,publica,Branca,feminino,nao_trabalha
+202610049,2026,Cota Escola Pública,acima_5_sm,Ensino Fundamental incompleto,Ensino Superior incompleto,Pública e privada,amarela,Feminino,nao_trabalha
+202610050,2026,Cota escola pública,acima_5_sm,Ensino Médio completo,medio_incompleto,publica_e_privada,Preta,,Não trabalha
+202610051,2026,Cota Escola Pública,Até 1 SM,Ensino Médio incompleto,Ensino Fundamental incompleto,,branca,Feminino,Não trabalha
+202610052,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Superior incompleto,superior_completo_pos,Pública,parda,Feminino,Trabalho informal ou autônomo
+202610053,2026,Ampla Concorrência,Até 1 SM,Ensino Superior completo ou pós-graduação,sem_escolaridade,publica,Parda,feminino,Estágio ou bolsa acadêmica
+202610054,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Superior incompleto,Ensino Fundamental completo,Pública,parda,feminino,estagio_ou_bolsa
+202610055,2026,Cota Escola Pública,"Mais de 1 a 1,5 SM",fundamental_incompleto,superior_incompleto,publica,Branca,Masculino,Estágio ou bolsa acadêmica
+202610056,2026,Ampla concorrência,Até 1 SM,Sem escolaridade,fundamental_completo,Privada com bolsa,Preta,Feminino,nao_trabalha
+202610057,2026,Ampla concorrência,Até 1 SM,fundamental_incompleto,Sem escolaridade,Pública e privada,Parda,Feminino,Estágio ou bolsa acadêmica
+202610058,2026,ppi,Até 1 SM,superior_incompleto,fundamental_incompleto,publica,Parda,Masculino,Não trabalha
+202610059,2026,Cota ppi,Até 1 sm,superior_completo_pos,medio_completo,Pública,,Masculino,Não trabalha
+202610060,2026,ppi,Até 1 SM,superior_completo_pos,,Pública,Branca,Masculino,nao_trabalha
+202610061,2026,escola_publica,Mais de 3 a 5 SM,Ensino Fundamental completo,Ensino Médio completo,Pública,Indígena,Masculino,Não trabalha
+202610062,2026,Cota ppi,1_a_1_5_sm,Ensino Superior incompleto,Ensino Médio incompleto,Pública,Preta,prefiro_nao_informar,Estágio ou bolsa acadêmica
+202610063,2026,Cota PPI,"Mais de 1,5 a 3 SM",Ensino Médio incompleto,Ensino Fundamental completo,Pública,,feminino,Não trabalha
+202610064,2026,Ampla Concorrência,Mais de 1.5 a 3 SM,superior_incompleto,,Pública e privada,,Não binário,nao_trabalha
+202610065,2026,pcd,"Mais de 1,5 a 3 SM",Ensino Médio incompleto,superior_incompleto,publica,Preta,Masculino,trabalho_informal
+202610066,2026,Ampla Concorrência,,Ensino Fundamental incompleto,Ensino Fundamental completo,privada_com_bolsa,Preta,Feminino,Trabalho informal ou autônomo
+202610067,2026,Cota PPI,Mais de 3 a 5 SM,sem_escolaridade,superior_incompleto,Pública,indigena,masculino,estagio_ou_bolsa
+202610068,2026,Cota PPI,1_5_a_3_sm,Ensino Superior completo ou pós-graduação,medio_incompleto,Pública,branca,masculino,Estágio ou bolsa acadêmica
+202610069,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Sem escolaridade,Pública,Parda,,Trabalho formal (CLT/estatutário)
+202610070,2026,Cota PPI,,fundamental_completo,Ensino Médio incompleto,Pública e privada,parda,Masculino,nao_trabalha
+202610071,2026,Cota Escola Pública,Mais de 1 a 1.5 SM,Ensino Fundamental completo,Ensino Médio incompleto,publica,Branca,feminino,
+202610072,2026,Ampla concorrência,1_a_1_5_sm,Ensino Fundamental completo,medio_incompleto,Pública,Parda,feminino,
+202610073,2026,ampla_concorrencia,Mais de 3 a 5 SM,superior_completo_pos,superior_incompleto,privada_sem_bolsa,Parda,feminino,nao_trabalha
+202610074,2026,ampla_concorrencia,,Sem escolaridade,Ensino Superior completo ou pós-graduação,Privada sem bolsa,branca,Feminino,Trabalho informal ou autônomo
+202610075,2026,ampla_concorrencia,"Mais de 1,5 a 3 SM",Sem escolaridade,Ensino Superior incompleto,publica,Parda,Masculino,trabalho_formal
+202610076,2026,ppi,,,Ensino Médio completo,publica,Parda,Masculino,Trabalho informal ou autônomo
+202610077,2026,Cota Escola Pública,Até 1 SM,Ensino Médio incompleto,medio_incompleto,Pública,parda,feminino,Trabalho formal (CLT/estatutário)
+202610078,2026,Cota Escola Pública,"Mais de 1 a 1,5 SM",Sem escolaridade,medio_completo,privada_com_bolsa,,Masculino,Estágio ou bolsa acadêmica
+202610079,2026,Cota PPI,Até 1 SM,,Ensino Fundamental completo,,,Feminino,trabalho_formal
+202610080,2026,Ampla Concorrência,acima_5_sm,Ensino Fundamental incompleto,Ensino Superior incompleto,,Parda,masculino,Estágio ou bolsa acadêmica
+202610081,2026,Ampla Concorrência,Até 1 SM,Ensino Fundamental incompleto,superior_incompleto,publica,Parda,feminino,estagio_ou_bolsa
+202610082,2026,ppi,"Mais de 1,5 a 3 SM",Sem escolaridade,fundamental_incompleto,publica,branca,Feminino,Não trabalha
+202610083,2026,Cota Quilombola/Indígena,,fundamental_incompleto,superior_completo_pos,Pública e privada,Parda,feminino,estagio_ou_bolsa
+202610084,2026,Cota Escola Pública,Acima de 5 SM,Ensino Superior incompleto,superior_incompleto,Privada sem bolsa,Preta,Feminino,Não trabalha
+202610085,2026,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,,Pública,,Feminino,estagio_ou_bolsa
+202610086,2026,ppi,Até 1 SM,,superior_completo_pos,publica_e_privada,,Feminino,Não trabalha
+202610087,2026,Cota ppi,Até 1 SM,Ensino Fundamental completo,Sem escolaridade,Pública,Branca,Feminino,Estágio ou bolsa acadêmica
+202610088,2026,Cota escola pública,"Mais de 1 a 1,5 SM",Ensino Fundamental completo,Sem escolaridade,Pública,,Feminino,nao_trabalha
+202610089,2026,Ampla Concorrência,Acima de 5 SM,Ensino Superior completo ou pós-graduação,Ensino Fundamental completo,Pública,Parda,,Não trabalha
+202610090,2026,Ampla concorrência,Acima de 5 SM,superior_incompleto,Ensino Médio incompleto,Privada sem bolsa,,Feminino,estagio_ou_bolsa
+202610091,2026,Cota PPI,"Mais de 1 a 1,5 SM",,fundamental_completo,publica,Preta,feminino,Não trabalha
+202610092,2026,Cota Quilombola/Indígena,"Mais de 1 a 1,5 SM",Ensino Fundamental incompleto,superior_completo_pos,Pública,preta,Feminino,trabalho_informal
+202610093,2026,Cota PPI,Até 1 SM,Ensino Fundamental completo,fundamental_incompleto,Pública,branca,Feminino,estagio_ou_bolsa
+202610094,2026,Cota Escola Pública,Mais de 1 a 1.5 SM,medio_incompleto,,Pública,Parda,Feminino,Não trabalha
+202610095,2026,Cota PPI,Mais de 1 a 1.5 SM,medio_incompleto,medio_completo,Pública e privada,Branca,,Não trabalha
+202610096,2026,Cota ppi,Até 1 SM,sem_escolaridade,Sem escolaridade,publica,Branca,feminino,Trabalho informal ou autônomo
+202610097,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Superior completo ou pós-graduação,superior_incompleto,publica,indigena,Masculino,Estágio ou bolsa acadêmica
+202610098,2026,Cota PPI,Mais de 3 a 5 SM,Ensino Médio completo,fundamental_completo,publica,Preta,feminino,nao_trabalha
+202610099,2026,Cota Escola Pública,Até 1 SM,Ensino Médio completo,Ensino Superior completo ou pós-graduação,Pública,branca,Masculino,nao_trabalha
+202610100,2026,Cota Escola Pública,Até 1 SM,fundamental_incompleto,Ensino Médio completo,publica,parda,Não binário,Trabalho formal (CLT/estatutário)
+202610101,2026,Cota PPI,Até 1 SM,superior_incompleto,Sem escolaridade,Pública,preta,Feminino,Trabalho informal ou autônomo
+202610102,2026,Cota Escola Pública,ate_1_sm,superior_incompleto,Sem escolaridade,privada_com_bolsa,Amarela,Feminino,nao_trabalha
+202610103,2026,Cota PcD,Até 1 SM,Sem escolaridade,sem_escolaridade,Privada com bolsa,Parda,Feminino,Não trabalha
+202610104,2026,Cota Escola Pública,1_5_a_3_sm,,superior_completo_pos,Privada com bolsa,branca,feminino,Não trabalha
+202610105,2026,Cota Escola Pública,Até 1 SM,medio_completo,,Pública,parda,feminino,Não trabalha
+202610106,2026,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Superior incompleto,Ensino Fundamental completo,publica,Parda,feminino,Trabalho formal (CLT/estatutário)
+202610107,2026,Cota Escola Pública,Mais de 3 a 5 SM,Ensino Fundamental incompleto,Ensino Fundamental incompleto,Pública,Preta,masculino,Trabalho informal ou autônomo
+202610108,2026,Cota escola pública,Mais de 3 a 5 SM,Ensino Superior completo ou pós-graduação,superior_completo_pos,publica,Branca,Masculino,Trabalho informal ou autônomo
+202610109,2026,Cota PPI,Mais de 1.5 a 3 SM,medio_incompleto,Ensino Fundamental incompleto,Privada sem bolsa,parda,Feminino,Trabalho formal (CLT/estatutário)
+202610110,2026,escola_publica,ate_1_sm,sem_escolaridade,medio_completo,Pública,Preta,Feminino,nao_trabalha
+202610111,2026,Cota Escola Pública,Até 1 SM,Sem escolaridade,Ensino Superior incompleto,Pública,,Feminino,trabalho_informal
+202610112,2026,Cota PPI,ate_1_sm,Ensino Fundamental incompleto,Ensino Fundamental completo,publica,Branca,Feminino,
+202610113,2026,Ampla Concorrência,acima_5_sm,Ensino Fundamental incompleto,Ensino Médio incompleto,Pública,preta,Masculino,Não trabalha
+202610114,2026,Cota PPI,Acima de 5 SM,Ensino Médio incompleto,Ensino Fundamental incompleto,Pública,Parda,Feminino,trabalho_formal
+202610115,2026,escola_publica,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,Ensino Fundamental completo,Pública,parda,Feminino,Não trabalha
+202610116,2026,Cota escola pública,"Mais de 1 a 1,5 SM",fundamental_incompleto,superior_completo_pos,Pública,preta,Feminino,Trabalho informal ou autônomo
+202610117,2026,Cota PPI,1_a_1_5_sm,Ensino Superior completo ou pós-graduação,Ensino Médio completo,Pública,parda,feminino,Trabalho informal ou autônomo
+202610118,2026,Cota ppi,Até 1 sm,fundamental_incompleto,Ensino Superior incompleto,publica,Preta,Feminino,Trabalho formal (CLT/estatutário)
+202610119,2026,Cota PPI,acima_5_sm,medio_completo,Ensino Médio incompleto,Privada com bolsa,Indígena,feminino,Trabalho formal (CLT/estatutário)
+202610120,2026,Cota escola pública,ate_1_sm,superior_completo_pos,Ensino Fundamental incompleto,publica,Branca,Feminino,nao_trabalha

@@ -1,0 +1,455 @@
+{
+  "metadados": {
+    "tabela": "prograd_escola_modalidade",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": 30,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": 17,
+      "percentual": 14.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 25,
+      "percentual": 20.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": 25,
+      "percentual": 20.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": 19,
+      "percentual": 15.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 37,
+      "percentual": 30.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Não informado",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada com bolsa",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Privada sem bolsa",
+      "modalidade_ingresso": "Cota PPI",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": 15,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": 30,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 32,
+      "percentual": 26.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota PcD",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota PPI",
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "tipo_escola_origem": "Pública e privada",
+      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

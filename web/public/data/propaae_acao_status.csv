@@ -1,0 +1,58 @@
+ano,acao_permanencia,status_beneficio,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Alimentação / Bandejão,Ativo,11,18.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Alimentação / Bandejão,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Alimentação / Bandejão,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Alimentação / Bandejão,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Alimentação / Bandejão,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Material Didático / Inclusão Digital,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Material Didático / Inclusão Digital,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Material Didático / Inclusão Digital,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Moradia,Ativo,7,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Moradia,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Moradia,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Transporte,Ativo,7,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Transporte,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Transporte,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio Transporte,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio-Creche,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio-Creche,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Auxílio-Creche,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Bolsa Permanência / Apoio Pedagógico,Ativo,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Bolsa Permanência / Apoio Pedagógico,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Bolsa Permanência / Apoio Pedagógico,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Alimentação / Bandejão,Ativo,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Alimentação / Bandejão,Concluído,5,8.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Material Didático / Inclusão Digital,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Material Didático / Inclusão Digital,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Material Didático / Inclusão Digital,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Moradia,Ativo,7,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Moradia,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Moradia,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Moradia,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Moradia,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Transporte,Ativo,10,16.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Transporte,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio Transporte,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio-Creche,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Auxílio-Creche,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Bolsa Permanência / Apoio Pedagógico,Ativo,7,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Bolsa Permanência / Apoio Pedagógico,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2025,Bolsa Permanência / Apoio Pedagógico,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Alimentação / Bandejão,Ativo,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Alimentação / Bandejão,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Alimentação / Bandejão,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Alimentação / Bandejão,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Alimentação / Bandejão,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Material Didático / Inclusão Digital,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Material Didático / Inclusão Digital,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Material Didático / Inclusão Digital,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Moradia,Ativo,8,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Moradia,Concluído,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Moradia,Suspenso,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Transporte,Ativo,9,15.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Transporte,Concluído,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Transporte,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio Transporte,Não informado,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Auxílio-Creche,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Bolsa Permanência / Apoio Pedagógico,Ativo,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
+2026,Bolsa Permanência / Apoio Pedagógico,Indeferido,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00

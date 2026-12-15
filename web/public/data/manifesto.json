@@ -1,0 +1,28 @@
+{
+  "versao_esquema": "1.0.0",
+  "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+  "limiar_supressao": 5,
+  "anos_disponiveis": [
+    2024,
+    2025,
+    2026
+  ],
+  "tabelas": [
+    "cruzamento_modalidade_acao",
+    "cruzamento_raca_acao",
+    "cruzamento_renda_acao",
+    "prograd_escola_modalidade",
+    "prograd_escolaridade_mae",
+    "prograd_escolaridade_pai",
+    "prograd_faixa_renda_familiar",
+    "prograd_genero",
+    "prograd_modalidade_ingresso",
+    "prograd_modalidade_renda",
+    "prograd_raca_cor",
+    "prograd_situacao_trabalho",
+    "prograd_tipo_escola_origem",
+    "propaae_acao_permanencia",
+    "propaae_acao_status",
+    "propaae_status_beneficio"
+  ]
+}

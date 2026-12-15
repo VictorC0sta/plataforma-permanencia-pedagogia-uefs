@@ -1,0 +1,121 @@
+Num_Matricula,Ano_Ingresso,Modalidade_Ingresso,Renda_Familiar_Bruta,Escolaridade_Mae,Escolaridade_Pai,Escola_Ensino_Medio,Raca_Cor,Identidade_Genero,Situacao_Ocupacional
+202410001,2024,Cota Escola Pública,"1 a 1,5 sm",Ensino Médio incompleto,Sem escolaridade,publica,Parda,Feminino,Trabalho informal ou autônomo
+202410002,2024,ampla concorrencia,Até 1 SM,,Ensino Fundamental completo,Pública,Não declarada,Feminino,Desempregado / Não trabalha
+202410003,2024,Cota Escola Pública,"Mais de 1,5 a 3 SM",Sem escolaridade,Ensino Superior completo ou pós-graduação,,Não declarada,Feminino,Trabalho informal ou autônomo
+202410004,2024,Ampla Concorrência,ate 1 sm,Sem escolaridade,1º grau incompleto,Pública,parda,feminino,Estágio ou bolsa acadêmica
+202410005,2024,Cota PPI,"De 1 a 1,5 SM",1º grau completo,,publica,Parda,,
+202410006,2024,cota escola publica,"1 a 1,5 sm",Sem escolaridade,1º grau completo,Escola Publica,Branca,Feminino,estagio ou bolsa
+202410007,2024,Cota Escola Pública,"Mais de 1 a 1,5 SM",Ensino Médio completo,Ensino Médio completo,publica,,Feminino,Desempregado / Não trabalha
+202410008,2024,Cota Escola Pública,"Mais de 1 a 1,5 SM",Ensino Fundamental incompleto,superior completo,Pública e privada,Preta,Mulher,Desempregado / Não trabalha
+202410009,2024,cota ppi,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Pós-graduação,Pública,Parda,feminino,Não trabalha
+202410010,2024,cota escola publica,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,Sem escolaridade,privada com bolsa,BRANCA,Feminino,nao trabalha
+202410011,2024,Ampla Concorrência,,Ensino Fundamental completo,sem escolaridade,Pública,Parda,Mulher,Estágio ou bolsa acadêmica
+202410012,2024,ampla concorrencia,"De 1 a 1,5 SM",,superior incompleto,Pública,PARDA,Não binário,Trabalho informal ou autônomo
+202410013,2024,Cota PcD,De 3 a 5 SM,Sem escolaridade,Ensino Fundamental incompleto,Privada com bolsa,Não declarada / Prefiro não responder,Feminino,Estágio ou bolsa acadêmica
+202410014,2024,Cota Quilombola/Indígena,Até 1 salário mínimo,Ensino Superior completo ou pós-graduação,Pós-graduação,publica,Não declarada,Homem,Estágio ou bolsa acadêmica
+202410015,2024,Cota PPI,Até 1 SM,sem escolaridade,2º grau completo,privada sem bolsa,BRANCA,Masculino,Estágio ou bolsa acadêmica
+202410016,2024,ampla concorrencia,Até 1 salário mínimo,Ensino Médio incompleto,Sem escolaridade,Pública,BRANCA,feminino,Estágio ou bolsa acadêmica
+202410017,2024,cota pcd,"Mais de 1,5 a 3 SM",Ensino Médio incompleto,superior incompleto,publica,Preta,feminino,Não trabalha
+202410018,2024,Cota PPI,"Mais de 1 a 1,5 SM",fundamental completo,Ensino Fundamental incompleto,privada com bolsa,Parda,Mulher,Trabalho informal ou autônomo
+202410019,2024,Cota PPI,"Mais de 1,5 a 3 SM",2º grau incompleto,fundamental completo,Pública,Parda,Prefiro não informar,nao trabalha
+202410020,2024,cota escola publica,"Mais de 1,5 a 3 SM",superior incompleto,Ensino Médio incompleto,publica,Parda,Feminino,CLT / Formal
+202410021,2024,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,medio incompleto,Pública,Parda,Mulher,Trabalho formal (CLT/estatutário)
+202410022,2024,Ampla Concorrência,3 a 5 sm,Ensino Fundamental incompleto,medio completo,Pública,parda,feminino,Estágio ou bolsa acadêmica
+202410023,2024,Cota Quilombola/Indígena,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,,Pública e privada,Parda,Feminino,Trabalho informal ou autônomo
+202410024,2024,Cota Escola Pública,,Ensino Fundamental incompleto,superior completo,Escola Publica,Parda,Feminino,Não trabalha
+202410025,2024,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Médio incompleto,Ensino Superior completo ou pós-graduação,Pública,PARDA,Feminino,Trabalho informal ou autônomo
+202410026,2024,Cota Escola Pública,,medio completo,Ensino Médio incompleto,Privada com bolsa,Parda,Mulher,
+202410027,2024,Cota PPI,Até 1 SM,Ensino Fundamental incompleto,,Pública,PRETA,Masculino,Trabalho formal (CLT/estatutário)
+202410028,2024,AMPLA CONCORRÊNCIA,Até 1 SM,Ensino Fundamental completo,Ensino Superior incompleto,Privada sem bolsa,PRETA,feminino,estagio ou bolsa
+202410029,2024,"Cota PPI (Pretos, Pardos e Indígenas)",Mais de 3 a 5 SM,Ensino Superior completo ou pós-graduação,Ensino Superior completo ou pós-graduação,Pública,,feminino,Trabalho informal ou autônomo
+202410030,2024,Cota PPI,"Mais de 1 a 1,5 SM",Sem escolaridade,1º grau completo,Pública,Parda,Feminino,Trabalho informal ou autônomo
+202410031,2024,cota ppi,"Mais de 1 a 1,5 SM",Ensino Médio incompleto,,Privada sem bolsa,Preta,Masculino,Estágio ou bolsa acadêmica
+202410032,2024,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Médio completo,Ensino Fundamental completo,Pública,PARDA,Masculino,Trabalho formal (CLT/estatutário)
+202410033,2024,Cota PPI,"Mais de 1 a 1,5 SM",,Sem escolaridade,Pública,parda,,trabalho formal
+202410034,2024,Cota PPI,,Sem escolaridade,Ensino Médio completo,Escola Publica,Preta,Feminino,Bolsista / Estagiário
+202410035,2024,Cota PPI,"Mais de 1,5 a 3 SM",Não alfabetizada / Sem escolaridade,,Privada sem bolsa,Parda,Feminino,Autônomo / Informal
+202410036,2024,Ampla Concorrência,"Mais de 1 a 1,5 SM",Ensino Superior completo,Ensino Superior incompleto,Privada com bolsa,preta,Homem,Não trabalha
+202410037,2024,Cota Escola Pública,"1 a 1,5 sm",sem escolaridade,Ensino Superior incompleto,Escola Publica,,Feminino,
+202410038,2024,Ampla Concorrência,,Ensino Fundamental incompleto,Ensino Superior incompleto,Escola Publica,Preta,,Não trabalha
+202410039,2024,Cota Escola Pública,"1,5 a 3 sm",Não alfabetizada / Sem escolaridade,Ensino Fundamental completo,Mista (pública e privada),Preta,Feminino,Não trabalha
+202410040,2024,Cota Escola Pública,acima de 5 sm,Sem escolaridade,Ensino Fundamental completo,Escola Publica,Preta,Feminino,
+202410041,2024,Ampla Concorrência,,Ensino Médio completo,Ensino Superior incompleto,Pública,Parda,Feminino,Não trabalha
+202410042,2024,AMPLA CONCORRÊNCIA,3 a 5 sm,1º grau incompleto,Ensino Superior incompleto,Pública,Preta,Feminino,Não trabalha
+202410043,2024,Cota PPI,"De 1,5 a 3 SM",medio incompleto,medio incompleto,Pública,Branca,Feminino,
+202410044,2024,Ampla Concorrência,Até 1 SM,Ensino Médio completo,Pós-graduação,privada com bolsa,PRETA,Masculino,Bolsista / Estagiário
+202410045,2024,Quilombola / Indígena,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,1º grau incompleto,Particular sem bolsa,Parda,Mulher,Trabalho formal (CLT/estatutário)
+202410046,2024,"Cota PPI (Pretos, Pardos e Indígenas)","Mais de 1,5 a 3 SM",Não alfabetizada / Sem escolaridade,Ensino Superior completo ou pós-graduação,Escola Publica,parda,feminino,Trabalho informal ou autônomo
+202410047,2024,cota escola publica,Até 1 salário mínimo,superior incompleto,Sem escolaridade,Pública,PARDA,feminino,Não trabalha
+202410048,2024,Cota PPI,"De 1 a 1,5 SM",Ensino Médio completo,Ensino Fundamental incompleto,publica,Preta,Não binário,Estágio ou bolsa acadêmica
+202410049,2024,ampla concorrencia,"Mais de 1,5 a 3 SM",Ensino Fundamental incompleto,Ensino Médio incompleto,Pública,Branca,Mulher,Estágio ou bolsa acadêmica
+202410050,2024,Cota PcD,Até 1 SM,Ensino Superior incompleto,Sem escolaridade,Pública,branca,Feminino,Estágio ou bolsa acadêmica
+202410051,2024,Escola Pública,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,Sem escolaridade,Escola Publica,Preta,Mulher,Estágio ou bolsa acadêmica
+202410052,2024,cota ppi,"Mais de 1 a 1,5 SM",1º grau incompleto,Sem escolaridade,Pública,preta,Feminino,Não trabalha
+202410053,2024,AMPLA CONCORRÊNCIA,ate 1 sm,Ensino Superior completo,Ensino Médio incompleto,Pública,Branca,Feminino,Estágio ou bolsa acadêmica
+202410054,2024,cota escola publica,Mais de 3 a 5 SM,Ensino Médio incompleto,Ensino Superior incompleto,Escola Publica,Parda,Mulher,estagio ou bolsa
+202410055,2024,Escola Pública,"Mais de 1,5 a 3 SM",Ensino Médio completo,sem escolaridade,Pública,Preta,Feminino,Estágio ou bolsa acadêmica
+202410056,2024,Quilombola / Indígena,Até 1 SM,Ensino Superior completo ou pós-graduação,Ensino Médio completo,Pública,Preta,,Bolsista / Estagiário
+202410057,2024,Cota PPI,acima de 5 sm,Ensino Fundamental completo,Ensino Superior incompleto,Pública,PARDA,Feminino,CLT / Formal
+202410058,2024,Cota Escola Pública,De 3 a 5 SM,Ensino Superior incompleto,Ensino Fundamental incompleto,privada sem bolsa,Parda,Masculino,
+202410059,2024,Ampla concorrencia,ate 1 sm,,Ensino Fundamental incompleto,Privada sem bolsa,PARDA,,nao trabalha
+202410060,2024,Cota Escola Pública,"1,5 a 3 sm",superior incompleto,Ensino Superior completo ou pós-graduação,Particular com bolsa,Indigena,feminino,CLT / Formal
+202410061,2024,Cota Escola Pública,Até 1 SM,medio completo,superior incompleto,Pública,parda,Feminino,Trabalho informal ou autônomo
+202410062,2024,Cota Escola Pública,Acima de 5 SM,Ensino Fundamental incompleto,medio incompleto,Privada com bolsa,Parda,Feminino,Não trabalha
+202410063,2024,Ampla concorrencia,"Mais de 1,5 a 3 SM",1º grau completo,Ensino Superior incompleto,Escola Publica,Parda,Feminino,Bolsista / Estagiário
+202410064,2024,"Cota PPI (Pretos, Pardos e Indígenas)","Mais de 1,5 a 3 SM",Ensino Fundamental completo,sem escolaridade,Pública,PARDA,Feminino,Não trabalha
+202410065,2024,cota ppi,ate 1 sm,Sem escolaridade,fundamental completo,Pública,Preta,Feminino,CLT / Formal
+202410066,2024,Ampla Concorrência,Mais de 3 a 5 SM,Sem escolaridade,Ensino Superior incompleto,Pública,Preta,,Não trabalha
+202410067,2024,cota ppi,Até 1 SM,1º grau completo,fundamental incompleto,Pública,PARDA,Masculino,Estágio ou bolsa acadêmica
+202410068,2024,Ampla Concorrência,ate 1 sm,Não alfabetizada / Sem escolaridade,Ensino Superior incompleto,Pública,parda,prefiro nao informar,Não trabalha
+202410069,2024,Cota PPI,Até 1 SM,Ensino Fundamental incompleto,Ensino Médio incompleto,Privada sem bolsa,preta,feminino,estagio ou bolsa
+202410070,2024,AMPLA CONCORRÊNCIA,"Mais de 1,5 a 3 SM",Ensino Superior incompleto,superior incompleto,Pública,Parda,,trabalho informal
+202410071,2024,cota ppi,ate 1 sm,Ensino Médio completo,Ensino Médio incompleto,Pública,,Feminino,Não trabalha
+202410072,2024,Cota PPI,3 a 5 sm,superior incompleto,Ensino Fundamental completo,publica,Parda,feminino,Trabalho informal ou autônomo
+202410073,2024,cota ppi,"De 1,5 a 3 SM",Ensino Fundamental completo,Ensino Fundamental incompleto,publica,Branca,Feminino,Trabalho informal ou autônomo
+202410074,2024,Ampla Concorrência,,Ensino Superior completo ou pós-graduação,,Pública,Branca,Feminino,Trabalho informal ou autônomo
+202410075,2024,Cota Quilombola/Indígena,Até 1 SM,Ensino Médio completo,superior incompleto,Pública,PARDA,Feminino,nao trabalha
+202410076,2024,Ampla Concorrência,Até 1 SM,Sem escolaridade,Sem escolaridade,Pública,Preta,Feminino,
+202410077,2024,Ampla Concorrência,"Mais de 1,5 a 3 SM",fundamental incompleto,Sem escolaridade,Privada sem bolsa,Parda,Masculino,nao trabalha
+202410078,2024,Cota PPI,"1,5 a 3 sm",medio completo,Ensino Fundamental incompleto,Pública e privada,Parda,Feminino,Não trabalha
+202410079,2024,Cota Escola Pública,ate 1 sm,Ensino Fundamental incompleto,Ensino Fundamental incompleto,Pública,PRETA,Feminino,Trabalho informal ou autônomo
+202410080,2024,cota ppi,Mais de 3 a 5 SM,2º grau incompleto,superior incompleto,Escola Publica,Preta,,Trabalho formal (CLT/estatutário)
+202410081,2024,Cota PPI,Até 1 SM,Ensino Superior completo ou pós-graduação,fundamental completo,Privada com bolsa,Preta,Feminino,Estágio ou bolsa acadêmica
+202410082,2024,Cota Escola Pública,"Mais de 1,5 a 3 SM",Não alfabetizada / Sem escolaridade,Ensino Superior completo ou pós-graduação,Pública e privada,Parda,Feminino,Não trabalha
+202410083,2024,Cota PcD,Mais de 3 a 5 SM,,,Pública,parda,prefiro nao informar,Trabalho formal (CLT/estatutário)
+202410084,2024,Ampla Concorrência,"De 1,5 a 3 SM",Ensino Superior completo ou pós-graduação,Ensino Médio completo,Particular com bolsa,PRETA,,trabalho formal
+202410085,2024,Cota Escola Pública,"Mais de 1,5 a 3 SM",medio completo,Ensino Médio incompleto,Privada com bolsa,Branca,Feminino,Bolsista / Estagiário
+202410086,2024,Ampla Concorrência,"Mais de 1,5 a 3 SM",Sem escolaridade,Ensino Fundamental completo,Privada sem bolsa,amarela,Feminino,Trabalho informal ou autônomo
+202410087,2024,Quilombola / Indígena,ate 1 sm,Ensino Superior completo ou pós-graduação,Ensino Superior completo ou pós-graduação,Pública,Preta,feminino,Não trabalha
+202410088,2024,Ampla Concorrência,Até 1 SM,superior completo,superior completo,Pública,amarela,Feminino,Não trabalha
+202410089,2024,Ampla Concorrência,Até 1 SM,Ensino Médio incompleto,Ensino Superior completo ou pós-graduação,Pública,Preta,Mulher,estagio ou bolsa
+202410090,2024,Escola Pública,"Mais de 1 a 1,5 SM",2º grau completo,fundamental incompleto,Pública,amarela,Masculino,Trabalho informal ou autônomo
+202410091,2024,Cota PcD,"Mais de 1,5 a 3 SM",1º grau incompleto,Ensino Fundamental incompleto,Pública,Indígena,Feminino,Desempregado / Não trabalha
+202410092,2024,Cota PPI,"Mais de 1,5 a 3 SM",Sem escolaridade,Ensino Médio completo,Pública,PRETA,Feminino,Desempregado / Não trabalha
+202410093,2024,"Cota PPI (Pretos, Pardos e Indígenas)",Mais de 3 a 5 SM,Ensino Médio completo,fundamental completo,publica,Branca,feminino,Não trabalha
+202410094,2024,Cota PPI,Até 1 SM,Ensino Fundamental completo,superior incompleto,Pública,Não declarada,Masculino,Trabalho informal ou autônomo
+202410095,2024,"Cota PPI (Pretos, Pardos e Indígenas)","De 1,5 a 3 SM",Ensino Médio completo,Ensino Médio incompleto,Privada com bolsa,Branca,Feminino,Não trabalha
+202410096,2024,Cota Escola Pública,Até 1 SM,Ensino Superior incompleto,Ensino Médio incompleto,publica,Não declarada,Feminino,Estágio ou bolsa acadêmica
+202410097,2024,Cota Escola Pública,Até 1 SM,Sem escolaridade,Ensino Superior incompleto,,Parda,Feminino,trabalho informal
+202410098,2024,Cota PPI,"1,5 a 3 sm",Ensino Médio completo,Ensino Médio completo,Privada sem bolsa,PRETA,Feminino,Não trabalha
+202410099,2024,"Cota PPI (Pretos, Pardos e Indígenas)",Acima de 5 SM,Ensino Fundamental incompleto,Sem escolaridade,Privada com bolsa,branca,feminino,Estágio ou bolsa acadêmica
+202410100,2024,Cota Escola Pública,"Mais de 1,5 a 3 SM",Ensino Superior completo,Sem escolaridade,publica e privada,parda,Mulher,Estágio ou bolsa acadêmica
+202410101,2024,Ampla Concorrência,Até 1 salário mínimo,Ensino Fundamental incompleto,medio completo,,PARDA,Feminino,Trabalho formal (CLT/estatutário)
+202410102,2024,Cota PPI,"1,5 a 3 sm",Ensino Médio completo,Ensino Médio incompleto,Particular com bolsa,parda,Feminino,Não trabalha
+202410103,2024,Ampla Concorrência,Até 1 salário mínimo,Ensino Médio incompleto,Ensino Fundamental incompleto,Pública,parda,Feminino,Não trabalha
+202410104,2024,Cota Quilombola/Indígena,Mais de 3 a 5 SM,1º grau completo,fundamental completo,Pública,Preta,,Não trabalha
+202410105,2024,Ampla concorrencia,"Mais de 1,5 a 3 SM",Ensino Médio completo,Ensino Superior incompleto,publica,Parda,Homem,Trabalho formal (CLT/estatutário)
+202410106,2024,Ampla Concorrência,Até 1 salário mínimo,superior incompleto,Ensino Superior incompleto,publica,,Feminino,trabalho formal
+202410107,2024,cota ppi,ate 1 sm,medio incompleto,Ensino Médio incompleto,Pública e privada,Parda,Feminino,Não trabalha
+202410108,2024,Ampla Concorrência,Até 1 salário mínimo,superior incompleto,Ensino Fundamental completo,Pública,Branca,Feminino,Desempregado / Não trabalha
+202410109,2024,ampla concorrencia,Acima de 5 SM,Ensino Superior completo ou pós-graduação,Ensino Fundamental incompleto,publica,Parda,Masculino,Trabalho informal ou autônomo
+202410110,2024,Cota PPI,"Mais de 1 a 1,5 SM",1º grau completo,Ensino Médio incompleto,publica,parda,feminino,Não trabalha
+202410111,2024,cota ppi,"Mais de 1,5 a 3 SM",Ensino Médio incompleto,Ensino Fundamental completo,publica,Parda,Feminino,Não trabalha
+202410112,2024,ampla concorrencia,"Mais de 1,5 a 3 SM",Sem escolaridade,Ensino Médio incompleto,Pública,Indígena,Feminino,estagio ou bolsa
+202410113,2024,Cota Escola Pública,"Mais de 1 a 1,5 SM",Ensino Superior incompleto,medio completo,Pública,PARDA,masculino,Não trabalha
+202410114,2024,cota ppi,,Ensino Médio incompleto,Sem escolaridade,Mista (pública e privada),Parda,Feminino,nao trabalha
+202410115,2024,Cota PcD,Acima de 5 SM,,sem escolaridade,publica,PRETA,Feminino,estagio ou bolsa
+202410116,2024,Cota Escola Pública,Até 1 SM,Sem escolaridade,fundamental incompleto,Privada com bolsa,preta,Prefiro não informar,Desempregado / Não trabalha
+202410117,2024,Ampla Concorrência,,Ensino Superior completo ou pós-graduação,Ensino Superior completo ou pós-graduação,Pública,parda,Feminino,Bolsista / Estagiário
+202410118,2024,Ampla Concorrência,"Mais de 1,5 a 3 SM",Ensino Fundamental completo,medio completo,Pública,Indigena,masculino,Trabalho formal (CLT/estatutário)
+202410119,2024,Ampla Concorrência,"De 1,5 a 3 SM",medio completo,Ensino Fundamental incompleto,publica,parda,Feminino,Bolsista / Estagiário
+202410120,2024,ampla concorrencia,Acima de 5 SM,Ensino Fundamental incompleto,Ensino Superior completo ou pós-graduação,Privada com bolsa,PRETA,feminino,Desempregado / Não trabalha
