@@ -1,0 +1,207 @@
+{
+  "metadados": {
+    "tabela": "taxa_acesso_modalidade",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n_grupo": 39,
+      "n": 15,
+      "percentual": 38.46,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n_grupo": 30,
+      "n": 12,
+      "percentual": 40.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "n_grupo": 34,
+      "n": 12,
+      "percentual": 35.29,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Indígena",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Cigano",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n_grupo": 35,
+      "n": 18,
+      "percentual": 51.43,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n_grupo": 28,
+      "n": 11,
+      "percentual": 39.29,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "n_grupo": 42,
+      "n": 12,
+      "percentual": 28.57,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Indígena",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Quilombola",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Cigano",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "n_grupo": 45,
+      "n": 18,
+      "percentual": 40.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "n_grupo": 20,
+      "n": 8,
+      "percentual": 40.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "n_grupo": 42,
+      "n": 17,
+      "percentual": 40.48,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Indígena",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Quilombola",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Cigano",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PcD",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

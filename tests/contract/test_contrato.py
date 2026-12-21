@@ -193,7 +193,7 @@ def test_validar_schema_rejeita_categoria_invalida_e_coluna_faltante() -> None:
         {
             "matricula": ["202410001"],
             "ano_referencia": [2024],
-            "acao_permanencia": ["Auxílio Moradia"],
+            "acao_permanencia": ["Residência Universitária"],
             "status_beneficio": ["Ativo"],
         }
     )

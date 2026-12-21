@@ -2,7 +2,7 @@
   "metadados": {
     "tabela": "prograd_modalidade_renda",
     "versao_esquema": "1.0.0",
-    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
     "limiar_supressao": 5,
     "anos_disponiveis": [
       2024,
@@ -61,6 +61,22 @@
     },
     {
       "ano": 2024,
+      "modalidade_ingresso": "Cota Cigano",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Cigano",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
       "modalidade_ingresso": "Cota Escola Pública",
       "faixa_renda_familiar": "Acima de 5 SM",
       "n": null,
@@ -109,6 +125,22 @@
     },
     {
       "ano": 2024,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Acima de 5 SM",
       "n": null,
@@ -117,6 +149,230 @@
     },
     {
       "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": 7,
+      "percentual": 5.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": 8,
+      "percentual": 6.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": 11,
+      "percentual": 9.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": 9,
+      "percentual": 7.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": 15,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Cigano",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": 10,
+      "percentual": 8.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Até 1 SM",
       "n": 9,
@@ -124,23 +380,23 @@
       "suprimido": false
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 8,
-      "percentual": 6.67,
+      "n": 14,
+      "percentual": 11.67,
       "suprimido": false
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": 13,
-      "percentual": 10.83,
+      "n": 12,
+      "percentual": 10.0,
       "suprimido": false
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Mais de 3 a 5 SM",
       "n": null,
@@ -148,7 +404,7 @@
       "suprimido": true
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Não informado",
       "n": null,
@@ -156,15 +412,7 @@
       "suprimido": true
     },
     {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Acima de 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PcD",
       "faixa_renda_familiar": "Até 1 SM",
       "n": null,
@@ -172,48 +420,40 @@
       "suprimido": true
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Até 1 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
       "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
       "n": null,
       "percentual": null,
       "suprimido": true
     },
     {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
       "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
       "n": null,
       "percentual": null,
       "suprimido": true
     },
     {
-      "ano": 2024,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Quilombola",
       "faixa_renda_familiar": "Mais de 3 a 5 SM",
       "n": null,
       "percentual": null,
@@ -221,7 +461,7 @@
     },
     {
       "ano": 2025,
-      "modalidade_ingresso": "Ampla Concorrência",
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
       "faixa_renda_familiar": "Acima de 5 SM",
       "n": null,
       "percentual": null,
@@ -229,240 +469,88 @@
     },
     {
       "ano": 2025,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Trans/Travesti/Transgênero",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
       "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": 14,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n": 11,
+      "percentual": 9.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n": 11,
+      "percentual": 9.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Cigano",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
       "faixa_renda_familiar": "Até 1 SM",
       "n": 7,
       "percentual": 5.83,
       "suprimido": false
     },
     {
-      "ano": 2025,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 7,
-      "percentual": 5.83,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": 10,
-      "percentual": 8.33,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Acima de 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Até 1 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
+      "ano": 2026,
       "modalidade_ingresso": "Cota Escola Pública",
       "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 7,
-      "percentual": 5.83,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": 6,
-      "percentual": 5.0,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Não informado",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Acima de 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Até 1 SM",
-      "n": 21,
-      "percentual": 17.5,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 13,
-      "percentual": 10.83,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": 13,
-      "percentual": 10.83,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PPI",
-      "faixa_renda_familiar": "Não informado",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota PcD",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Até 1 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2025,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Não informado",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Acima de 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Até 1 SM",
-      "n": 10,
-      "percentual": 8.33,
-      "suprimido": false
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Mais de 3 a 5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Ampla Concorrência",
-      "faixa_renda_familiar": "Não informado",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Acima de 5 SM",
       "n": 5,
       "percentual": 4.17,
       "suprimido": false
@@ -470,26 +558,10 @@
     {
       "ano": 2026,
       "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Até 1 SM",
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
       "n": null,
       "percentual": null,
       "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 14,
-      "percentual": 11.67,
-      "suprimido": false
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Cota Escola Pública",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": 10,
-      "percentual": 8.33,
-      "suprimido": false
     },
     {
       "ano": 2026,
@@ -503,6 +575,30 @@
       "ano": 2026,
       "modalidade_ingresso": "Cota Escola Pública",
       "faixa_renda_familiar": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Indígena",
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
       "n": null,
       "percentual": null,
       "suprimido": true
@@ -519,16 +615,16 @@
       "ano": 2026,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Até 1 SM",
-      "n": 15,
-      "percentual": 12.5,
+      "n": 9,
+      "percentual": 7.5,
       "suprimido": false
     },
     {
       "ano": 2026,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": 11,
-      "percentual": 9.17,
+      "n": 10,
+      "percentual": 8.33,
       "suprimido": false
     },
     {
@@ -551,9 +647,9 @@
       "ano": 2026,
       "modalidade_ingresso": "Cota PPI",
       "faixa_renda_familiar": "Não informado",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
     },
     {
       "ano": 2026,
@@ -565,7 +661,15 @@
     },
     {
       "ano": 2026,
-      "modalidade_ingresso": "Cota PcD",
+      "modalidade_ingresso": "Cota Quilombola",
+      "faixa_renda_familiar": "Até 1 SM",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Quilombola",
       "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
       "n": null,
       "percentual": null,
@@ -573,7 +677,7 @@
     },
     {
       "ano": 2026,
-      "modalidade_ingresso": "Cota PcD",
+      "modalidade_ingresso": "Cota Quilombola",
       "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
       "n": null,
       "percentual": null,
@@ -581,23 +685,7 @@
     },
     {
       "ano": 2026,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
-      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "modalidade_ingresso": "Cota Quilombola/Indígena",
+      "modalidade_ingresso": "Cota Quilombola",
       "faixa_renda_familiar": "Não informado",
       "n": null,
       "percentual": null,

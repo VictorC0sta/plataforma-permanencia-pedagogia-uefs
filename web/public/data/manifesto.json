@@ -1,6 +1,6 @@
 {
   "versao_esquema": "1.0.0",
-  "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+  "data_geracao": "2026-12-18T20:50:56.931688+00:00",
   "limiar_supressao": 5,
   "anos_disponiveis": [
     2024,
@@ -9,20 +9,36 @@
   ],
   "tabelas": [
     "cruzamento_modalidade_acao",
+    "cruzamento_modalidade_acao_inferencia",
     "cruzamento_raca_acao",
     "cruzamento_renda_acao",
+    "plurianual_modalidade_acao",
+    "plurianual_raca_acao",
+    "plurianual_renda_acao",
+    "prograd_acesso_computador",
+    "prograd_acesso_internet",
+    "prograd_condicao_moradia",
     "prograd_escola_modalidade",
     "prograd_escolaridade_mae",
     "prograd_escolaridade_pai",
+    "prograd_expectativa_ensino_superior",
     "prograd_faixa_renda_familiar",
     "prograd_genero",
+    "prograd_lingua_estrangeira",
+    "prograd_meio_transporte",
     "prograd_modalidade_ingresso",
     "prograd_modalidade_renda",
+    "prograd_participa_renda_familiar",
     "prograd_raca_cor",
     "prograd_situacao_trabalho",
+    "prograd_tipo_escola_fundamental",
     "prograd_tipo_escola_origem",
     "propaae_acao_permanencia",
     "propaae_acao_status",
-    "propaae_status_beneficio"
+    "propaae_status_beneficio",
+    "taxa_acesso_modalidade",
+    "taxa_acesso_modalidade_acao",
+    "taxa_acesso_raca",
+    "taxa_acesso_renda"
   ]
 }

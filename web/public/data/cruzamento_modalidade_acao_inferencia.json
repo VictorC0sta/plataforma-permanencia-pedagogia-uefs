@@ -1,0 +1,607 @@
+{
+  "metadados": {
+    "tabela": "cruzamento_modalidade_acao_inferencia",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Ampla Concorrência",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota Escola Pública",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": 6,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Auxílio Residente",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Residência Universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PPI",
+      "acao_permanencia": "Restaurante Universitário",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Cota PcD",
+      "acao_permanencia": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Apoio a Entidades Estudantis",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "modalidade_ingresso": "Outras cotas",
+      "acao_permanencia": "Auxílio Emergencial",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    }
+  ]
+}

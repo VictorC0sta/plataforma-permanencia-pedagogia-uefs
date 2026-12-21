@@ -14,6 +14,14 @@ PROGRAD:
     COR_RACA: raca_cor
     GENERO_ALUNO: genero
     TRABALHO_ATUAL: situacao_trabalho
+    MEIO_DESLOCAMENTO: meio_transporte
+    CONTRIBUI_RENDA_DOMICILIO: participa_renda_familiar
+    TIPO_ESCOLA_FUNDAMENTAL: tipo_escola_fundamental
+    EXPECTATIVA_GRADUACAO: expectativa_ensino_superior
+    SITUACAO_MORADIA: condicao_moradia
+    IDIOMA_ESTRANGEIRO: lingua_estrangeira
+    POSSUI_COMPUTADOR: acesso_computador
+    POSSUI_INTERNET: acesso_internet
   categorias:
     modalidade_ingresso:
       "AC": "Ampla Concorrência"
@@ -22,8 +30,14 @@ PROGRAD:
       "Cota Escola Publica": "Cota Escola Pública"
       "PPI": "Cota PPI"
       "COTA_PPI": "Cota PPI"
-      "QI": "Cota Quilombola/Indígena"
-      "Quilombola/Indigena": "Cota Quilombola/Indígena"
+      "INDIGENA": "Cota Indígena"
+      "COTA INDÍGENA": "Cota Indígena"
+      "QUILOMBOLA": "Cota Quilombola"
+      "COTA QUILOMBOLA": "Cota Quilombola"
+      "CIGANO": "Cota Cigano"
+      "COTA CIGANO": "Cota Cigano"
+      "TRANS / TRAVESTI / TRANSGENERO": "Cota Trans/Travesti/Transgênero"
+      "COTA TRANS/TRAVESTI/TRANSGÊNERO": "Cota Trans/Travesti/Transgênero"
       "PCD": "Cota PcD"
       "Pessoa com Deficiência": "Cota PcD"
     faixa_renda_familiar:
@@ -83,6 +97,62 @@ PROGRAD:
       "ESTAGIO / BOLSA": "Estágio ou bolsa acadêmica"
       "TRABALHO FORMAL": "Trabalho formal (CLT/estatutário)"
       "TRABALHO INFORMAL": "Trabalho informal ou autônomo"
+    meio_transporte:
+      "A PE / BICICLETA": "A pé/bicicleta"
+      "A PÉ/BICICLETA": "A pé/bicicleta"
+      "TRANSPORTE PUBLICO": "Transporte público"
+      "TRANSPORTE PÚBLICO": "Transporte público"
+      "TRANSPORTE PROPRIO": "Transporte próprio"
+      "TRANSPORTE PRÓPRIO": "Transporte próprio"
+      "ESCOLAR/FRETADO/CARONA": "Transporte escolar/fretado/carona"
+      "TRANSPORTE ESCOLAR / FRETADO / CARONA": "Transporte escolar/fretado/carona"
+    participa_renda_familiar:
+      "SIM": "Sim"
+      "S": "Sim"
+      "NAO": "Não"
+      "NÃO": "Não"
+    tipo_escola_fundamental:
+      "PUBLICA": "Pública"
+      "PÚBLICA": "Pública"
+      "PRIVADA S/ BOLSA": "Privada sem bolsa"
+      "PRIVADA C/ BOLSA": "Privada com bolsa"
+      "PUBLICA E PRIVADA": "Pública e privada"
+    expectativa_ensino_superior:
+      "FORMACAO PROFISSIONAL / MERCADO DE TRABALHO": "Formação profissional/mercado de trabalho"
+      "FORMAÇÃO PROFISSIONAL": "Formação profissional/mercado de trabalho"
+      "ASCENSAO SOCIAL / RENDA": "Ascensão social/renda"
+      "ASCENSÃO SOCIAL": "Ascensão social/renda"
+      "REALIZACAO PESSOAL / CONHECIMENTO": "Realização pessoal/conhecimento"
+      "REALIZAÇÃO PESSOAL": "Realização pessoal/conhecimento"
+      "OUTRA": "Outra"
+      "OUTRO": "Outra"
+    condicao_moradia:
+      "CASA DA FAMILIA": "Casa da família"
+      "CASA DOS PAIS": "Casa da família"
+      "MORADIA PROPRIA/ALUGADA NA CIDADE": "Moradia própria/alugada na cidade"
+      "MORADIA PRÓPRIA OU ALUGADA": "Moradia própria/alugada na cidade"
+      "RESIDENCIA UNIVERSITARIA": "Residência universitária"
+      "RESIDÊNCIA UNIVERSITÁRIA": "Residência universitária"
+      "OUTRA": "Outra"
+      "OUTRO": "Outra"
+    lingua_estrangeira:
+      "NENHUMA": "Nenhuma"
+      "NÃO POSSUI": "Nenhuma"
+      "INGLES": "Inglês"
+      "INGLÊS": "Inglês"
+      "ESPANHOL": "Espanhol"
+      "OUTRA": "Outra"
+      "OUTRO IDIOMA": "Outra"
+    acesso_computador:
+      "SIM": "Sim"
+      "S": "Sim"
+      "NAO": "Não"
+      "NÃO": "Não"
+    acesso_internet:
+      "SIM": "Sim"
+      "S": "Sim"
+      "NAO": "Não"
+      "NÃO": "Não"
 
 PROPAAE:
   colunas:
@@ -92,15 +162,22 @@ PROPAAE:
     STATUS_ACAO: status_beneficio
   categorias:
     acao_permanencia:
-      "AUXILIO MORADIA": "Auxílio Moradia"
-      "AUXÍLIO MORADIA": "Auxílio Moradia"
-      "ALIMENTACAO / BANDEJAO": "Alimentação / Bandejão"
-      "RESTAURANTE UNIVERSITARIO": "Alimentação / Bandejão"
-      "AUXILIO TRANSPORTE": "Auxílio Transporte"
-      "AUXILIO CRECHE": "Auxílio-Creche"
-      "AUXÍLIO CRECHE": "Auxílio-Creche"
-      "BOLSA PERMANENCIA / APOIO PEDAGOGICO": "Bolsa Permanência / Apoio Pedagógico"
-      "MATERIAL DIDATICO / INCLUSAO DIGITAL": "Auxílio Material Didático / Inclusão Digital"
+      "RESIDENCIA UNIVERSITARIA": "Residência Universitária"
+      "RESIDÊNCIA UNIVERSITÁRIA": "Residência Universitária"
+      "RESTAURANTE UNIVERSITARIO": "Restaurante Universitário"
+      "RESTAURANTE UNIVERSITÁRIO": "Restaurante Universitário"
+      "AUXILIO RESIDENTE": "Auxílio Residente"
+      "AUXÍLIO RESIDENTE": "Auxílio Residente"
+      "AUXILIO PERMANENCIA": "Auxílio Permanência"
+      "AUXÍLIO PERMANÊNCIA": "Auxílio Permanência"
+      "AUXILIO EMERGENCIAL": "Auxílio Emergencial"
+      "AUXÍLIO EMERGENCIAL": "Auxílio Emergencial"
+      "APOIO A ENTIDADES ESTUDANTIS": "Apoio a Entidades Estudantis"
+      "APOIO ENTIDADES ESTUDANTIS": "Apoio a Entidades Estudantis"
+      "APOIO PSICOSSOCIAL/PEDAGOGICO/CLINICO": "Apoio Psicossocial/Pedagógico/Clínico"
+      "APOIO PSICOSSOCIAL / PEDAGÓGICO / CLÍNICO": "Apoio Psicossocial/Pedagógico/Clínico"
+      "APOIO A ACOES CULTURAIS/DESPORTIVAS/RECREATIVAS": "Apoio a Ações Culturais/Desportivas/Recreativas"
+      "APOIO A AÇÕES CULTURAIS / DESPORTIVAS / RECREATIVAS": "Apoio a Ações Culturais/Desportivas/Recreativas"
     status_beneficio:
       "ATIVO": "Ativo"
       "Em vigor": "Ativo"

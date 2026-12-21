@@ -17,9 +17,12 @@ PESOS_CATEGORIAS_SIMULADOS: dict[str, dict[str, float]] = {
     "modalidade_ingresso": {
         "Ampla Concorrência": 0.30,
         "Cota Escola Pública": 0.25,
-        "Cota PPI": 0.35,
-        "Cota Quilombola/Indígena": 0.05,
-        "Cota PcD": 0.05,
+        "Cota PPI": 0.34,
+        "Cota Indígena": 0.03,
+        "Cota Quilombola": 0.03,
+        "Cota Cigano": 0.01,
+        "Cota Trans/Travesti/Transgênero": 0.01,
+        "Cota PcD": 0.03,
     },
     "faixa_renda_familiar": {
         "Até 1 SM": 0.32,
@@ -54,13 +57,59 @@ PESOS_CATEGORIAS_SIMULADOS: dict[str, dict[str, float]] = {
         "Trabalho formal (CLT/estatutário)": 0.14,
         "Trabalho informal ou autônomo": 0.18,
     },
+    # SUPOSIÇÃO: Distribuições simuladas das novas variáveis da PROGRAD.
+    "meio_transporte": {
+        "A pé/bicicleta": 0.20,
+        "Transporte público": 0.40,
+        "Transporte próprio": 0.15,
+        "Transporte escolar/fretado/carona": 0.25,
+    },
+    "participa_renda_familiar": {
+        "Sim": 0.35,
+        "Não": 0.65,
+    },
+    "tipo_escola_fundamental": {
+        "Pública": 0.72,
+        "Privada sem bolsa": 0.08,
+        "Privada com bolsa": 0.12,
+        "Pública e privada": 0.08,
+    },
+    "expectativa_ensino_superior": {
+        "Formação profissional/mercado de trabalho": 0.40,
+        "Ascensão social/renda": 0.25,
+        "Realização pessoal/conhecimento": 0.25,
+        "Outra": 0.10,
+    },
+    "condicao_moradia": {
+        "Casa da família": 0.60,
+        "Moradia própria/alugada na cidade": 0.20,
+        "Residência universitária": 0.10,
+        "Outra": 0.10,
+    },
+    "lingua_estrangeira": {
+        "Nenhuma": 0.45,
+        "Inglês": 0.35,
+        "Espanhol": 0.15,
+        "Outra": 0.05,
+    },
+    "acesso_computador": {
+        "Sim": 0.80,
+        "Não": 0.20,
+    },
+    "acesso_internet": {
+        "Sim": 0.92,
+        "Não": 0.08,
+    },
+    # SUPOSIÇÃO: Distribuição uniforme na ausência de frequências reais da PROPAAE.
     "acao_permanencia": {
-        "Auxílio Moradia": 0.20,
-        "Alimentação / Bandejão": 0.28,
-        "Auxílio Transporte": 0.22,
-        "Auxílio-Creche": 0.06,
-        "Bolsa Permanência / Apoio Pedagógico": 0.14,
-        "Auxílio Material Didático / Inclusão Digital": 0.10,
+        "Residência Universitária": 0.125,
+        "Restaurante Universitário": 0.125,
+        "Auxílio Residente": 0.125,
+        "Auxílio Permanência": 0.125,
+        "Auxílio Emergencial": 0.125,
+        "Apoio a Entidades Estudantis": 0.125,
+        "Apoio Psicossocial/Pedagógico/Clínico": 0.125,
+        "Apoio a Ações Culturais/Desportivas/Recreativas": 0.125,
     },
     "status_beneficio": {
         "Ativo": 0.65,

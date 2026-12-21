@@ -48,7 +48,7 @@ Como os dados institucionais reais chegam em momentos distintos e envolvem infor
 ### 3.2 Supressão Primária e Secundária (`LIMIAR_SUPRESSAO = 5`)
 - **Decisão:** suprimir qualquer célula com `0 < n < 5` (`suprimido: true`, `n: null`, `percentual: null`) e aplicar **supressão secundária iterativa** por eixos de agrupamento (`etl/agregar.py`).
 - **Justificativa:**
-  - Em cursos específicos (como Pedagogia por ano de ingresso), combinações raras (ex.: `Cota Quilombola/Indígena × Auxílio-Creche`) podem ter 1 a 4 estudantes, permitindo reidentificação indireta;
+  - Em cursos específicos (como Pedagogia por ano de ingresso), combinações raras (ex.: `Cota Cigano × Apoio Psicossocial/Pedagógico/Clínico`) podem ter 1 a 4 estudantes, permitindo reidentificação indireta;
   - A supressão apenas primária é insuficiente quando os totais marginais ou percentuais permitem recuperar uma única célula oculta por subtração. Por isso, quando há exatamente uma célula suprimida em um grupo/eixo, a segunda menor célula elegível também é suprimida.
   - Em tabelas cruzadas, a supressão secundária é aplicada simultaneamente nos eixos linha e coluna (`[["ano", col_linha], ["ano", col_coluna]]` ou `[[col_linha], [col_coluna]]`).
 
@@ -56,20 +56,29 @@ Como os dados institucionais reais chegam em momentos distintos e envolvem infor
 
 ## 4. Decisões Metodológicas e Estatísticas
 
-### 4.1 Estratégia Dual de Cruzamento (`individual` vs. `agregado`)
+### 4.1 Categorias de Ações de Permanência
+- categorias derivadas do plano de trabalho; conferir com o texto oficial da Resolução antes do envio do pedido
+
+### 4.2 Categorias de Modalidade de Ingresso
+- **Decisão:** distinguir as modalidades `Cota Indígena`, `Cota Quilombola`, `Cota Cigano` e `Cota Trans/Travesti/Transgênero`, sem presumir que registros combinados possam ser desambiguados.
+- **Mapeamento:** códigos combinados como `QI` não são atribuídos a uma dessas modalidades sem confirmação da fonte; devem ser esclarecidos antes da padronização.
+- **Privacidade e inferência:** essas quatro categorias tendem a ser suprimidas (`n < 5`). Para inferência, o ETL as agrupa como `Outras cotas` antes da supressão na tabela `cruzamento_modalidade_acao_inferencia`, usada em `analise/relatorio_ic.qmd`; a tabela descritiva preserva as oito modalidades.
+
+### 4.3 Estratégia Dual de Cruzamento (`individual` vs. `agregado`)
 - **Decisão:** cruzar PROGRAD e PROPAAE por `id_pseudo` quando ambas as bases dispõem de registros individuais pseudonimizados; caso contrário (ex.: PROPAAE enviar apenas totais agregados sem `matricula`), ativar automaticamente o **modo agregado** em `etl/cruzar.py`.
 - **Justificativa:** garante que o projeto entregue valor analítico completo independentemente da decisão administrativa/ética sobre cessão de dados individuais.
 
-### 4.2 Tratamento de Supressão nas Análises Estatísticas em R/Quarto (`analise/relatorio_ic.qmd`)
-- **Decisão:** filtrar explicitamente células com `suprimido == TRUE` ou `is.na(n)` antes do cálculo do teste qui-quadrado ($\chi^2$) e do coeficiente **Cramér's V**, emitindo nota metodológica automática sempre que células forem removidas.
+### 4.4 Tratamento de Supressão nas Análises Estatísticas em R/Quarto (`analise/relatorio_ic.qmd`)
+- **Decisão:** filtrar explicitamente células com `suprimido == TRUE` ou `is.na(n)` antes do cálculo do teste qui-quadrado ($\chi^2$) e do coeficiente **Cramér's V**, emitindo nota metodológica automática sempre que células forem removidas. Excluir células suprimidas evita tratá-las como zero, mas introduz viés porque permanecem apenas células maiores; a mitigação é usar tabelas plurianuais com categorias recolapsadas.
 - **Justificativa:** células suprimidas representam valores reais entre `1` e `4` (ou ocultos por proteção secundária), **não** zeros estruturais. Substituir `NA` por `0` distorceria artificialmente os totais marginais, os graus de liberdade e a estatística $\chi^2$. Quando a matriz remanescente após filtragem possuir menos de 2 linhas ou 2 colunas válidas, o teste é omitido com aviso explícito.
 
-### 4.3 Limitações Metodológicas e de Escopo (v1)
+### 4.5 Limitações Metodológicas e de Escopo (v1)
 1. **Escopo curricular:** a v1 cobre exclusivamente o curso de Licenciatura em Pedagogia (embora a arquitetura comporte extensão futura com adição de coluna `curso`).
 2. **Suposições pré-dados reais:** itens marcados com `# SUPOSIÇÃO:` no código e em `etl/dicionario.yaml` refletem o formato esperado antes da recepção integral das planilhas reais e deverão ser validados/ajustados na etapa de adaptação aos dados reais.
 3. **Efeito da supressão em tabelas esparsas:** em cruzamentos altamente segmentados por ano único, a proteção de privacidade (`n < 5`) pode suprimir grande parte das caselas, recomendando-se a consolidação plurianual (ex.: 2024–2026) para inferência estatística com $\chi^2$ e Cramér's V.
 4. **Ausência de inferência causal ou modelos preditivos:** o projeto tem caráter descritivo, diagnóstico e associativo (não realiza predição individual de evasão).
 5. **Indisponibilidade de cruzamento no modo agregado:** caso alguma fonte forneça apenas agregados, não será possível mensurar associações individuais entre perfil socioeconômico e acesso a auxílios específicos.
+6. **Cobertura de coortes:** o cruzamento cobre apenas ingressantes 2024–2026; beneficiários de coortes anteriores ficam sem par.
 
 ---
 

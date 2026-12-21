@@ -1,0 +1,57 @@
+{
+  "metadados": {
+    "tabela": "plurianual_raca_acao",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Demais",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "raca_cor": "Não informado",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "raca_cor": "Outras",
+      "acao_permanencia": "Demais",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "raca_cor": "Outras",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "raca_cor": "Preta/Parda",
+      "acao_permanencia": "Demais",
+      "n": 60,
+      "percentual": 41.67,
+      "suprimido": false
+    },
+    {
+      "raca_cor": "Preta/Parda",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": 47,
+      "percentual": 32.64,
+      "suprimido": false
+    }
+  ]
+}

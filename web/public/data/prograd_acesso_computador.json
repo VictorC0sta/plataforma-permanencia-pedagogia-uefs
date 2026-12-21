@@ -1,0 +1,78 @@
+{
+  "metadados": {
+    "tabela": "prograd_acesso_computador",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Sim",
+      "n": 94,
+      "percentual": 78.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não",
+      "n": 17,
+      "percentual": 14.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": 9,
+      "percentual": 7.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Sim",
+      "n": 96,
+      "percentual": 80.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não",
+      "n": 18,
+      "percentual": 15.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Sim",
+      "n": 79,
+      "percentual": 65.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não",
+      "n": 30,
+      "percentual": 25.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": 11,
+      "percentual": 9.17,
+      "suprimido": false
+    }
+  ]
+}

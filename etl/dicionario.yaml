@@ -27,14 +27,17 @@ fontes:
         nullable: false
 
       - nome_padronizado: modalidade_ingresso
-        # SUPOSIÇÃO: Categorias consolidadas a partir das reservas de vagas da UEFS (ampla concorrência, escola pública, PPI, quilombola/indígena e PcD).
+        # SUPOSIÇÃO: Categorias consolidadas a partir das reservas de vagas da UEFS.
         pergunta_original: "Modalidade/categoria de ingresso na graduação"
         tipo: category
         categorias:
           - "Ampla Concorrência"
           - "Cota Escola Pública"
           - "Cota PPI"
-          - "Cota Quilombola/Indígena"
+          - "Cota Indígena"
+          - "Cota Quilombola"
+          - "Cota Cigano"
+          - "Cota Trans/Travesti/Transgênero"
           - "Cota PcD"
         anos_vigencia: [2024, 2025, 2026]
         fonte: PROGRAD
@@ -148,6 +151,112 @@ fontes:
         sensibilidade: quase-identificadora
         nullable: true
 
+      - nome_padronizado: meio_transporte
+        # SUPOSIÇÃO: Texto da pergunta sobre o meio de transporte mais usado para chegar à universidade.
+        pergunta_original: "Qual meio de transporte você utiliza com maior frequência para chegar à universidade?"
+        tipo: category
+        categorias:
+          - "A pé/bicicleta"
+          - "Transporte público"
+          - "Transporte próprio"
+          - "Transporte escolar/fretado/carona"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: participa_renda_familiar
+        # SUPOSIÇÃO: Texto da pergunta sobre a participação da renda individual na renda familiar.
+        pergunta_original: "Você participa da renda familiar?"
+        tipo: category
+        categorias:
+          - "Sim"
+          - "Não"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: tipo_escola_fundamental
+        # SUPOSIÇÃO: Categorias de tipo de escola em que cursou a maior parte do Ensino Fundamental.
+        pergunta_original: "Em que tipo de escola você cursou a maior parte do Ensino Fundamental?"
+        tipo: category
+        categorias:
+          - "Pública"
+          - "Privada sem bolsa"
+          - "Privada com bolsa"
+          - "Pública e privada"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: expectativa_ensino_superior
+        # SUPOSIÇÃO: Texto da pergunta sobre a principal expectativa em relação ao ensino superior.
+        pergunta_original: "Qual é sua principal expectativa em relação ao ensino superior?"
+        tipo: category
+        categorias:
+          - "Formação profissional/mercado de trabalho"
+          - "Ascensão social/renda"
+          - "Realização pessoal/conhecimento"
+          - "Outra"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: publica
+        nullable: true
+
+      - nome_padronizado: condicao_moradia
+        # SUPOSIÇÃO: Texto da pergunta sobre a condição de moradia durante o período letivo.
+        pergunta_original: "Qual é sua condição de moradia durante o período letivo?"
+        tipo: category
+        categorias:
+          - "Casa da família"
+          - "Moradia própria/alugada na cidade"
+          - "Residência universitária"
+          - "Outra"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: quase-identificadora
+        nullable: true
+
+      - nome_padronizado: lingua_estrangeira
+        # SUPOSIÇÃO: Texto da pergunta sobre língua estrangeira conhecida ou estudada.
+        pergunta_original: "Qual língua estrangeira você conhece ou estuda?"
+        tipo: category
+        categorias:
+          - "Nenhuma"
+          - "Inglês"
+          - "Espanhol"
+          - "Outra"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: publica
+        nullable: true
+
+      - nome_padronizado: acesso_computador
+        # SUPOSIÇÃO: Texto da pergunta sobre acesso a computador.
+        pergunta_original: "Você tem acesso a computador?"
+        tipo: category
+        categorias:
+          - "Sim"
+          - "Não"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: publica
+        nullable: true
+
+      - nome_padronizado: acesso_internet
+        # SUPOSIÇÃO: Texto da pergunta sobre acesso à internet.
+        pergunta_original: "Você tem acesso à internet?"
+        tipo: category
+        categorias:
+          - "Sim"
+          - "Não"
+        anos_vigencia: [2024, 2025, 2026]
+        fonte: PROGRAD
+        sensibilidade: publica
+        nullable: true
+
   PROPAAE:
     descricao: "Registros de acesso às ações de permanência estudantil (PROPAAE - Resolução Consepe nº 050/2018)"
     variaveis:
@@ -176,12 +285,14 @@ fontes:
         pergunta_original: "Modalidade/ação de permanência estudantil acessada (Art. 4º Resolução Consepe nº 050/2018)"
         tipo: category
         categorias:
-          - "Auxílio Moradia"
-          - "Alimentação / Bandejão"
-          - "Auxílio Transporte"
-          - "Auxílio-Creche"
-          - "Bolsa Permanência / Apoio Pedagógico"
-          - "Auxílio Material Didático / Inclusão Digital"
+          - "Residência Universitária"
+          - "Restaurante Universitário"
+          - "Auxílio Residente"
+          - "Auxílio Permanência"
+          - "Auxílio Emergencial"
+          - "Apoio a Entidades Estudantis"
+          - "Apoio Psicossocial/Pedagógico/Clínico"
+          - "Apoio a Ações Culturais/Desportivas/Recreativas"
         anos_vigencia: [2024, 2025, 2026]
         fonte: PROPAAE
         sensibilidade: sensivel

@@ -1,0 +1,193 @@
+ano,modalidade_ingresso,acao_permanencia,n_grupo,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Ampla Concorrência,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ampla Concorrência,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Escola Pública,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PPI,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Indígena,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Quilombola,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Cigano,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota Trans/Travesti/Transgênero,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Cota PcD,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ampla Concorrência,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Escola Pública,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PPI,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Indígena,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Quilombola,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Cigano,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota Trans/Travesti/Transgênero,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Cota PcD,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Auxílio Emergencial,45,6,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ampla Concorrência,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Escola Pública,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Apoio Psicossocial/Pedagógico/Clínico,42,6,14.29,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PPI,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Indígena,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Quilombola,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Cigano,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota Trans/Travesti/Transgênero,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Residência Universitária,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Restaurante Universitário,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Auxílio Residente,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Auxílio Permanência,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Auxílio Emergencial,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Apoio a Entidades Estudantis,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Apoio Psicossocial/Pedagógico/Clínico,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Cota PcD,Apoio a Ações Culturais/Desportivas/Recreativas,,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00

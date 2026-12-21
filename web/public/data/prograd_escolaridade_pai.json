@@ -2,7 +2,7 @@
   "metadados": {
     "tabela": "prograd_escolaridade_pai",
     "versao_esquema": "1.0.0",
-    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
     "limiar_supressao": 5,
     "anos_disponiveis": [
       2024,
@@ -77,51 +77,51 @@
     {
       "ano": 2025,
       "categoria": "Ensino Fundamental incompleto",
-      "n": 15,
-      "percentual": 12.5,
-      "suprimido": false
+      "n": null,
+      "percentual": null,
+      "suprimido": true
     },
     {
       "ano": 2025,
       "categoria": "Ensino Fundamental completo",
-      "n": 21,
-      "percentual": 17.5,
+      "n": 18,
+      "percentual": 15.0,
       "suprimido": false
     },
     {
       "ano": 2025,
       "categoria": "Ensino Médio incompleto",
-      "n": 19,
-      "percentual": 15.83,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "categoria": "Ensino Médio completo",
-      "n": 15,
-      "percentual": 12.5,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "categoria": "Ensino Superior incompleto",
       "n": 14,
       "percentual": 11.67,
       "suprimido": false
     },
     {
       "ano": 2025,
+      "categoria": "Ensino Médio completo",
+      "n": 16,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Ensino Superior incompleto",
+      "n": 15,
+      "percentual": 12.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
       "categoria": "Ensino Superior completo ou pós-graduação",
-      "n": 12,
-      "percentual": 10.0,
+      "n": 24,
+      "percentual": 20.0,
       "suprimido": false
     },
     {
       "ano": 2025,
       "categoria": "Não informado",
-      "n": 6,
-      "percentual": 5.0,
-      "suprimido": false
+      "n": null,
+      "percentual": null,
+      "suprimido": true
     },
     {
       "ano": 2026,
@@ -140,8 +140,8 @@
     {
       "ano": 2026,
       "categoria": "Ensino Fundamental completo",
-      "n": 19,
-      "percentual": 15.83,
+      "n": 20,
+      "percentual": 16.67,
       "suprimido": false
     },
     {
@@ -154,29 +154,29 @@
     {
       "ano": 2026,
       "categoria": "Ensino Médio completo",
-      "n": 14,
-      "percentual": 11.67,
+      "n": 19,
+      "percentual": 15.83,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Ensino Superior incompleto",
-      "n": 17,
-      "percentual": 14.17,
+      "n": 16,
+      "percentual": 13.33,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Ensino Superior completo ou pós-graduação",
-      "n": 14,
-      "percentual": 11.67,
+      "n": 12,
+      "percentual": 10.0,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Não informado",
-      "n": 8,
-      "percentual": 6.67,
+      "n": 5,
+      "percentual": 4.17,
       "suprimido": false
     }
   ]

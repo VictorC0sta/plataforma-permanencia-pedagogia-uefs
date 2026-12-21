@@ -39,7 +39,10 @@ def test_padronizacao_leitura_xlsx(tmp_path: Path) -> None:
         {
             "Num_Matricula": ["202410001", "202410002"],
             "Ano_Ref": [2024, 2024],
-            "Tipo_Auxilio_Permanencia": ["auxilio moradia", "Bandejão / Alimentação"],
+            "Tipo_Auxilio_Permanencia": [
+                "residencia universitaria",
+                "restaurante universitario",
+            ],
             "Situacao_Beneficio": ["ATIVO", "Concluido"],
         }
     )
@@ -47,7 +50,10 @@ def test_padronizacao_leitura_xlsx(tmp_path: Path) -> None:
     df_bruto.to_excel(caminho_xlsx, index=False)
 
     df_pad = padronizar_dados(ano=2024, fonte="PROPAAE", diretorio_entrada=tmp_path)
-    assert list(df_pad["acao_permanencia"]) == ["Auxílio Moradia", "Alimentação / Bandejão"]
+    assert list(df_pad["acao_permanencia"]) == [
+        "Residência Universitária",
+        "Restaurante Universitário",
+    ]
     assert list(df_pad["status_beneficio"]) == ["Ativo", "Concluído"]
     assert df_pad["matricula"].tolist() == ["202410001", "202410002"]
     validar_schema(df_pad, fonte="PROPAAE")

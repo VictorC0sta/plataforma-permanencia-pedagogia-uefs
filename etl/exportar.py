@@ -33,13 +33,13 @@ def validar_tabela_exportacao(
             f"colunas proibidas presentes ({colunas_proibidas})."
         )
 
-    if "n" not in df.columns:
+    if "n" not in df.columns and "n_grupo" not in df.columns:
         return
 
     tem_flag_suprimido = "suprimido" in df.columns
     for idx in df.index:
         suprimido = bool(df.loc[idx, "suprimido"]) if tem_flag_suprimido else False
-        valor_n = df.loc[idx, "n"]
+        valor_n = df.loc[idx, "n"] if "n" in df.columns else None
 
         if suprimido and pd.notna(valor_n):
             raise ValueError(
@@ -57,8 +57,46 @@ def validar_tabela_exportacao(
                 "célula suprimida ainda expõe percentual."
             )
 
+        if (
+            suprimido
+            and "n_grupo" in df.columns
+            and pd.notna(df.loc[idx, "n_grupo"])
+        ):
+            raise ValueError(
+                f"Bloqueio de privacidade na tabela '{nome_tabela}': "
+                f"célula suprimida ainda expõe n_grupo={df.loc[idx, 'n_grupo']}."
+            )
+
+        if "n_grupo" in df.columns:
+            valor_n_grupo = df.loc[idx, "n_grupo"]
+            if not suprimido and pd.isna(valor_n_grupo):
+                raise ValueError(
+                    f"Bloqueio de privacidade na tabela '{nome_tabela}': "
+                    "célula não suprimida sem n_grupo."
+                )
+        else:
+            valor_n_grupo = None
+
+        if pd.notna(valor_n_grupo):
+            valor_grupo = float(valor_n_grupo)
+            if not suprimido and valor_grupo < limiar_supressao:
+                raise ValueError(
+                    f"Bloqueio de privacidade na tabela '{nome_tabela}': "
+                    "célula não suprimida com "
+                    f"n_grupo < {limiar_supressao} (n_grupo={valor_n_grupo})."
+                )
+
         if pd.notna(valor_n):
             valor_num = float(valor_n)
+            if (
+                "n_grupo" in df.columns
+                and not suprimido
+                and valor_num < limiar_supressao
+            ):
+                raise ValueError(
+                    f"Bloqueio de privacidade na tabela '{nome_tabela}': "
+                    f"célula não suprimida com n < {limiar_supressao} (n={valor_n})."
+                )
             if 0 < valor_num < limiar_supressao:
                 raise ValueError(
                     f"Bloqueio de privacidade na tabela '{nome_tabela}': "

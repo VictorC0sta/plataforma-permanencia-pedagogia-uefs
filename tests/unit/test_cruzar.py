@@ -29,6 +29,7 @@ def test_cruzamento_por_id_pseudo_sinteticos_com_taxa_correspondencia(
     assert resultado.metricas.total_propaae == len(df_propaae)
     assert resultado.metricas.registros_pareados == 48
     assert resultado.metricas.registros_sem_par_propaae == 12
+    assert resultado.metricas.registros_veteranos_sem_par == 12
     assert resultado.metricas.taxa_correspondencia == pytest.approx(0.80, abs=0.02)
     assert resultado.metricas.total_sem_par == (
         resultado.metricas.registros_sem_par_propaae
@@ -62,6 +63,7 @@ def test_fallback_automatico_para_modo_agregado_sem_id_pseudo(
 
     assert resultado.metricas.modo == "agregado"
     assert resultado.metricas.registros_pareados == 0
+    assert resultado.metricas.registros_veteranos_sem_par == 40
     assert resultado.metricas.taxa_correspondencia == 0.0
     assert resultado.metricas.total_propaae == 40
     assert "propaae_acao_permanencia" in resultado.tabelas_agregadas

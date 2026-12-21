@@ -1,61 +1,61 @@
 matricula,ano_referencia,acao_permanencia,status_beneficio
-202610029,2026,Auxílio Transporte,Ativo
-202490011,2026,Auxílio Moradia,Ativo
-202610010,2026,Auxílio Moradia,concluido
-202490003,2026,Auxílio Moradia,Ativo
-202610014,2026,Alimentação / Bandejão,ativo
-202490010,2026,Auxílio Material Didático / Inclusão Digital,Indeferido
-202610072,2026,Auxílio Transporte,Ativo
-202610025,2026,auxilio_creche,Ativo
-202610062,2026,Alimentação / Bandejão,Indeferido
-202610073,2026,Auxílio creche,Ativo
-202610015,2026,Auxílio Material Didático / Inclusão Digital,indeferido
-202610060,2026,Alimentação / Bandejão,Concluído
-202610113,2026,Auxílio Material Didático / Inclusão Digital,Ativo
-202490007,2026,Auxílio Transporte,Ativo
-202610044,2026,auxilio_creche,Ativo
-202610098,2026,Alimentação / Bandejão,ativo
-202610068,2026,Auxílio Transporte,
-202610082,2026,Auxílio Transporte,Ativo
-202610045,2026,material_didatico_inclusao_digital,Ativo
-202610103,2026,material_didatico_inclusao_digital,Concluído
-202610079,2026,Alimentação / Bandejão,Ativo
-202610011,2026,material_didatico_inclusao_digital,concluido
-202610093,2026,Bolsa permanência,Indeferido
-202610023,2026,Auxílio Transporte,concluido
-202610049,2026,Auxílio Moradia,concluido
-202490005,2026,Auxílio Moradia,concluido
-202610047,2026,Auxílio Moradia,Ativo
-202610114,2026,Auxílio Moradia,Ativo
-202490012,2026,material_didatico_inclusao_digital,indeferido
-202610099,2026,Alimentação / Bandejão,concluido
-202490004,2026,Auxílio Transporte,Concluído
-202610030,2026,Auxílio Transporte,indeferido
-202610077,2026,Auxílio transporte,Ativo
-202610115,2026,Alimentação / Bandejão,
-202610118,2026,Auxílio transporte,Ativo
-202610001,2026,auxilio_transporte,Ativo
-202610097,2026,Auxílio Transporte,Ativo
-202610037,2026,Auxílio Moradia,Concluído
-202490006,2026,Auxílio-Creche,ativo
-202610046,2026,Auxílio moradia,ativo
-202610020,2026,auxilio_transporte,concluido
-202610081,2026,Alimentação / Bandejão,
-202610048,2026,alimentacao_bandejao,Suspenso
-202610003,2026,Bolsa Permanência / Apoio Pedagógico,ativo
-202490008,2026,Auxílio moradia,suspenso
-202610083,2026,material_didatico_inclusao_digital,ativo
-202610087,2026,Bolsa Permanência / Apoio Pedagógico,Ativo
-202610063,2026,Alimentação / Bandejão,Ativo
-202610040,2026,alimentacao_bandejao,Ativo
-202610107,2026,Auxílio Moradia,Ativo
-202490001,2026,Auxílio Material Didático / Inclusão Digital,Concluído
-202490009,2026,auxilio_transporte,Concluído
-202490002,2026,auxilio_moradia,Ativo
-202610031,2026,Auxílio Transporte,Concluído
-202610100,2026,Auxílio Moradia,suspenso
-202610101,2026,Auxílio Transporte,Concluído
-202610027,2026,Auxílio Transporte,ativo
-202610033,2026,auxilio_moradia,ativo
-202610022,2026,Bolsa Permanência / Apoio Pedagógico,Indeferido
-202610064,2026,Alimentação / Bandejão,ativo
+202610076,2026,Restaurante Universitário,Ativo
+202610055,2026,Apoio Psicossocial/Pedagógico/Clínico,
+202610110,2026,Residência universitária,Suspenso
+202610066,2026,Auxílio Emergencial,ativo
+202610063,2026,auxilio_permanencia,Ativo
+202610112,2026,Auxílio residente,Ativo
+202490003,2026,Auxílio Permanência,
+202610009,2026,restaurante_universitario,ativo
+202610109,2026,restaurante_universitario,Ativo
+202610106,2026,Apoio Psicossocial/Pedagógico/Clínico,Ativo
+202490008,2026,Restaurante Universitário,ativo
+202610036,2026,Apoio a Entidades Estudantis,Ativo
+202490011,2026,Apoio a Entidades Estudantis,Concluído
+202610113,2026,Residência universitária,Ativo
+202490010,2026,Apoio a Ações Culturais/Desportivas/Recreativas,ativo
+202610050,2026,Apoio Psicossocial/Pedagógico/Clínico,Ativo
+202610029,2026,Apoio Psicossocial/Pedagógico/Clínico,Ativo
+202610080,2026,Apoio Psicossocial/Pedagógico/Clínico,Suspenso
+202610078,2026,Auxílio Emergencial,Concluído
+202610028,2026,Apoio a Ações Culturais/Desportivas/Recreativas,Suspenso
+202610059,2026,Restaurante universitário,Ativo
+202610019,2026,Residência Universitária,Ativo
+202610079,2026,Apoio a Entidades Estudantis,Ativo
+202490007,2026,Auxílio residente,Ativo
+202610023,2026,Auxílio Emergencial,ativo
+202610058,2026,Auxílio Permanência,Ativo
+202610013,2026,Auxílio Residente,ativo
+202610069,2026,Apoio a Ações Culturais/Desportivas/Recreativas,Ativo
+202490009,2026,restaurante_universitario,ativo
+202610007,2026,Restaurante Universitário,Ativo
+202610118,2026,Apoio a Entidades Estudantis,Ativo
+202490006,2026,Apoio Psicossocial/Pedagógico/Clínico,Indeferido
+202610120,2026,apoio_psicossocial_pedagogico_clinico,Ativo
+202490004,2026,Restaurante universitário,ativo
+202610010,2026,Apoio a Ações Culturais/Desportivas/Recreativas,ativo
+202490012,2026,Auxílio Emergencial,Ativo
+202610092,2026,Apoio Psicossocial/Pedagógico/Clínico,
+202490005,2026,Residência Universitária,Ativo
+202490001,2026,Auxílio residente,Indeferido
+202610027,2026,Auxílio Emergencial,suspenso
+202610049,2026,Auxílio Emergencial,ativo
+202610002,2026,Residência universitária,Suspenso
+202610102,2026,Auxílio Emergencial,Ativo
+202610096,2026,Apoio a Entidades Estudantis,Indeferido
+202610034,2026,Auxílio residente,Ativo
+202610082,2026,Auxílio Emergencial,Indeferido
+202610022,2026,Auxílio Residente,Ativo
+202610097,2026,Apoio Psicossocial/Pedagógico/Clínico,Ativo
+202610116,2026,Auxílio emergencial,
+202610044,2026,Auxílio Emergencial,Ativo
+202610085,2026,Apoio a ações culturais/desportivas/recreativas,Ativo
+202610075,2026,apoio_entidades_estudantis,ativo
+202610011,2026,auxilio_residente,Ativo
+202610025,2026,Apoio a Entidades Estudantis,Ativo
+202490002,2026,Apoio a Ações Culturais/Desportivas/Recreativas,Ativo
+202610057,2026,Residência Universitária,ativo
+202610052,2026,Apoio a Entidades Estudantis,concluido
+202610048,2026,Restaurante Universitário,Ativo
+202610072,2026,Apoio psicossocial/pedagógico/clínico,concluido
+202610108,2026,Apoio a Entidades Estudantis,ativo

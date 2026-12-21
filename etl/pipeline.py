@@ -39,6 +39,7 @@ class RegistroExecucao:
     arquivos_exportados: tuple[Path, ...] = ()
     modo_cruzamento: str | None = None
     taxa_correspondencia: float | None = None
+    registros_veteranos_sem_par: int | None = None
 
     def como_dict(self) -> dict[str, object]:
         """Converte o registro para dicionário serializável em JSON."""
@@ -55,6 +56,7 @@ class RegistroExecucao:
             "total_arquivos_exportados": len(self.arquivos_exportados),
             "modo_cruzamento": self.modo_cruzamento,
             "taxa_correspondencia": self.taxa_correspondencia,
+            "registros_veteranos_sem_par": self.registros_veteranos_sem_par,
         }
 
 
@@ -228,6 +230,7 @@ def executar_pipeline(
     arquivos_exportados: list[Path] = []
     modo_cruzamento: str | None = None
     taxa_correspondencia: float | None = None
+    registros_veteranos_sem_par: int | None = None
 
     if exportar:
         df_prograd_all = _ler_particoes_processed(processed / "prograd")
@@ -240,6 +243,9 @@ def executar_pipeline(
         )
         modo_cruzamento = resultado_cruz.metricas.modo
         taxa_correspondencia = resultado_cruz.metricas.taxa_correspondencia
+        registros_veteranos_sem_par = (
+            resultado_cruz.metricas.registros_veteranos_sem_par
+        )
 
         df_cruzado_ind = (
             resultado_cruz.dados
@@ -274,6 +280,7 @@ def executar_pipeline(
         arquivos_exportados=tuple(arquivos_exportados),
         modo_cruzamento=modo_cruzamento,
         taxa_correspondencia=taxa_correspondencia,
+        registros_veteranos_sem_par=registros_veteranos_sem_par,
     )
     logger.info(json.dumps(registro.como_dict(), ensure_ascii=False))
     return registro

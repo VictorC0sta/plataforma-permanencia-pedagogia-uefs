@@ -1,0 +1,57 @@
+{
+  "metadados": {
+    "tabela": "plurianual_renda_acao",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "faixa_renda_familiar": "Até 1,5 SM",
+      "acao_permanencia": "Demais",
+      "n": 44,
+      "percentual": 30.56,
+      "suprimido": false
+    },
+    {
+      "faixa_renda_familiar": "Até 1,5 SM",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": 31,
+      "percentual": 21.53,
+      "suprimido": false
+    },
+    {
+      "faixa_renda_familiar": "Mais de 1,5 SM",
+      "acao_permanencia": "Demais",
+      "n": 30,
+      "percentual": 20.83,
+      "suprimido": false
+    },
+    {
+      "faixa_renda_familiar": "Mais de 1,5 SM",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": 24,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "faixa_renda_familiar": "Não informado",
+      "acao_permanencia": "Demais",
+      "n": 10,
+      "percentual": 6.94,
+      "suprimido": false
+    },
+    {
+      "faixa_renda_familiar": "Não informado",
+      "acao_permanencia": "Moradia/Alimentação",
+      "n": 5,
+      "percentual": 3.47,
+      "suprimido": false
+    }
+  ]
+}

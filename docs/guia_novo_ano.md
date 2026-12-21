@@ -57,7 +57,7 @@ PROPAAE:
     Nome_Bruto_Status: status_beneficio
   categorias:
     acao_permanencia:
-      "valor_bruto_na_planilha": "Auxílio Moradia"
+      "valor_bruto_na_planilha": "Residência Universitária"
       # ... mapear para as categorias do Art. 4º da Resolução Consepe nº 050/2018
     status_beneficio:
       "valor_bruto_na_planilha": "Ativo"

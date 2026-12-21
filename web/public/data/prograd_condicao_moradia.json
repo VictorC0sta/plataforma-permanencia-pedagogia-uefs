@@ -1,0 +1,120 @@
+{
+  "metadados": {
+    "tabela": "prograd_condicao_moradia",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "categoria": "Casa da família",
+      "n": 70,
+      "percentual": 58.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Moradia própria/alugada na cidade",
+      "n": 22,
+      "percentual": 18.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Residência universitária",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Outra",
+      "n": 12,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Não informado",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Casa da família",
+      "n": 64,
+      "percentual": 53.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Moradia própria/alugada na cidade",
+      "n": 24,
+      "percentual": 20.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Residência universitária",
+      "n": 9,
+      "percentual": 7.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Outra",
+      "n": 17,
+      "percentual": 14.17,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Não informado",
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Casa da família",
+      "n": 62,
+      "percentual": 51.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Moradia própria/alugada na cidade",
+      "n": 21,
+      "percentual": 17.5,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Residência universitária",
+      "n": 13,
+      "percentual": 10.83,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Outra",
+      "n": 12,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Não informado",
+      "n": 12,
+      "percentual": 10.0,
+      "suprimido": false
+    }
+  ]
+}

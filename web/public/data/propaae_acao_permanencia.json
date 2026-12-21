@@ -2,7 +2,7 @@
   "metadados": {
     "tabela": "propaae_acao_permanencia",
     "versao_esquema": "1.0.0",
-    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
     "limiar_supressao": 5,
     "anos_disponiveis": [
       2024,
@@ -13,128 +13,170 @@
   "dados": [
     {
       "ano": 2024,
-      "categoria": "Auxílio Moradia",
-      "n": 10,
-      "percentual": 16.67,
+      "categoria": "Residência Universitária",
+      "n": 13,
+      "percentual": 21.67,
       "suprimido": false
     },
     {
       "ano": 2024,
-      "categoria": "Alimentação / Bandejão",
-      "n": 19,
-      "percentual": 31.67,
-      "suprimido": false
-    },
-    {
-      "ano": 2024,
-      "categoria": "Auxílio Transporte",
-      "n": 12,
-      "percentual": 20.0,
-      "suprimido": false
-    },
-    {
-      "ano": 2024,
-      "categoria": "Auxílio-Creche",
-      "n": 6,
-      "percentual": 10.0,
-      "suprimido": false
-    },
-    {
-      "ano": 2024,
-      "categoria": "Bolsa Permanência / Apoio Pedagógico",
+      "categoria": "Restaurante Universitário",
       "n": 8,
       "percentual": 13.33,
       "suprimido": false
     },
     {
       "ano": 2024,
-      "categoria": "Auxílio Material Didático / Inclusão Digital",
+      "categoria": "Auxílio Residente",
+      "n": 9,
+      "percentual": 15.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "categoria": "Auxílio Emergencial",
+      "n": 8,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Apoio a Entidades Estudantis",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "categoria": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "categoria": "Residência Universitária",
+      "n": 8,
+      "percentual": 13.33,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Restaurante Universitário",
+      "n": 10,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Auxílio Residente",
+      "n": 6,
+      "percentual": 10.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "categoria": "Auxílio Permanência",
       "n": 5,
       "percentual": 8.33,
       "suprimido": false
     },
     {
       "ano": 2025,
-      "categoria": "Auxílio Moradia",
-      "n": 14,
-      "percentual": 23.33,
+      "categoria": "Auxílio Emergencial",
+      "n": 7,
+      "percentual": 11.67,
       "suprimido": false
     },
     {
       "ano": 2025,
-      "categoria": "Alimentação / Bandejão",
-      "n": 11,
-      "percentual": 18.33,
+      "categoria": "Apoio a Entidades Estudantis",
+      "n": 8,
+      "percentual": 13.33,
       "suprimido": false
     },
     {
       "ano": 2025,
-      "categoria": "Auxílio Transporte",
-      "n": 14,
-      "percentual": 23.33,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "categoria": "Auxílio-Creche",
-      "n": 6,
-      "percentual": 10.0,
-      "suprimido": false
-    },
-    {
-      "ano": 2025,
-      "categoria": "Bolsa Permanência / Apoio Pedagógico",
+      "categoria": "Apoio Psicossocial/Pedagógico/Clínico",
       "n": 9,
       "percentual": 15.0,
       "suprimido": false
     },
     {
       "ano": 2025,
-      "categoria": "Auxílio Material Didático / Inclusão Digital",
-      "n": 6,
-      "percentual": 10.0,
+      "categoria": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": 7,
+      "percentual": 11.67,
       "suprimido": false
     },
     {
       "ano": 2026,
-      "categoria": "Auxílio Moradia",
-      "n": 14,
-      "percentual": 23.33,
-      "suprimido": false
-    },
-    {
-      "ano": 2026,
-      "categoria": "Alimentação / Bandejão",
-      "n": 12,
-      "percentual": 20.0,
-      "suprimido": false
-    },
-    {
-      "ano": 2026,
-      "categoria": "Auxílio Transporte",
-      "n": 17,
-      "percentual": 28.33,
-      "suprimido": false
-    },
-    {
-      "ano": 2026,
-      "categoria": "Auxílio-Creche",
+      "categoria": "Residência Universitária",
       "n": null,
       "percentual": null,
       "suprimido": true
     },
     {
       "ano": 2026,
-      "categoria": "Bolsa Permanência / Apoio Pedagógico",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
-    },
-    {
-      "ano": 2026,
-      "categoria": "Auxílio Material Didático / Inclusão Digital",
+      "categoria": "Restaurante Universitário",
       "n": 9,
       "percentual": 15.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Auxílio Residente",
+      "n": 7,
+      "percentual": 11.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Auxílio Permanência",
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "categoria": "Auxílio Emergencial",
+      "n": 10,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Apoio a Entidades Estudantis",
+      "n": 9,
+      "percentual": 15.0,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Apoio Psicossocial/Pedagógico/Clínico",
+      "n": 10,
+      "percentual": 16.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "categoria": "Apoio a Ações Culturais/Desportivas/Recreativas",
+      "n": 6,
+      "percentual": 10.0,
       "suprimido": false
     }
   ]

@@ -2,7 +2,7 @@
   "metadados": {
     "tabela": "prograd_raca_cor",
     "versao_esquema": "1.0.0",
-    "data_geracao": "2026-12-15T18:44:27.785444+00:00",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
     "limiar_supressao": 5,
     "anos_disponiveis": [
       2024,
@@ -63,30 +63,30 @@
     {
       "ano": 2025,
       "categoria": "Preta",
-      "n": 40,
-      "percentual": 33.33,
+      "n": 34,
+      "percentual": 28.33,
       "suprimido": false
     },
     {
       "ano": 2025,
       "categoria": "Parda",
-      "n": 50,
-      "percentual": 41.67,
+      "n": 54,
+      "percentual": 45.0,
       "suprimido": false
     },
     {
       "ano": 2025,
       "categoria": "Branca",
-      "n": 17,
-      "percentual": 14.17,
+      "n": 11,
+      "percentual": 9.17,
       "suprimido": false
     },
     {
       "ano": 2025,
       "categoria": "Amarela",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
     },
     {
       "ano": 2025,
@@ -105,57 +105,57 @@
     {
       "ano": 2025,
       "categoria": "Não informado",
-      "n": 7,
-      "percentual": 5.83,
+      "n": 8,
+      "percentual": 6.67,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Preta",
-      "n": 23,
-      "percentual": 19.17,
+      "n": 28,
+      "percentual": 23.33,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Parda",
-      "n": 46,
-      "percentual": 38.33,
+      "n": 47,
+      "percentual": 39.17,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Branca",
-      "n": 27,
-      "percentual": 22.5,
+      "n": 20,
+      "percentual": 16.67,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Amarela",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
+      "n": 5,
+      "percentual": 4.17,
+      "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Indígena",
-      "n": 7,
-      "percentual": 5.83,
+      "n": 5,
+      "percentual": 4.17,
       "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Não declarada",
-      "n": null,
-      "percentual": null,
-      "suprimido": true
+      "n": 6,
+      "percentual": 5.0,
+      "suprimido": false
     },
     {
       "ano": 2026,
       "categoria": "Não informado",
-      "n": 13,
-      "percentual": 10.83,
+      "n": 9,
+      "percentual": 7.5,
       "suprimido": false
     }
   ]

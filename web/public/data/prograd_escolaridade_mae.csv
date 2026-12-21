@@ -1,25 +1,25 @@
 ano,categoria,n,percentual,suprimido,versao_esquema,data_geracao
-2024,Sem escolaridade,22,18.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Fundamental incompleto,16,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Fundamental completo,16,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Médio incompleto,14,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Médio completo,19,15.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Superior incompleto,14,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Ensino Superior completo ou pós-graduação,13,10.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Não informado,6,5.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Sem escolaridade,9,7.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Fundamental incompleto,13,10.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Fundamental completo,17,14.17,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Médio incompleto,21,17.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Médio completo,17,14.17,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Superior incompleto,16,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Ensino Superior completo ou pós-graduação,15,12.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Não informado,12,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Sem escolaridade,16,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Fundamental incompleto,21,17.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Fundamental completo,19,15.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Médio incompleto,14,11.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Médio completo,10,8.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Superior incompleto,13,10.83,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Ensino Superior completo ou pós-graduação,18,15.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Não informado,9,7.5,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Sem escolaridade,22,18.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Fundamental incompleto,16,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Fundamental completo,16,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Médio incompleto,14,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Médio completo,19,15.83,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Superior incompleto,14,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Ensino Superior completo ou pós-graduação,13,10.83,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Não informado,6,5.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Sem escolaridade,14,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Fundamental incompleto,16,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Fundamental completo,20,16.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Médio incompleto,15,12.5,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Médio completo,20,16.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Superior incompleto,17,14.17,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Ensino Superior completo ou pós-graduação,11,9.17,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Não informado,7,5.83,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Sem escolaridade,15,12.5,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Fundamental incompleto,23,19.17,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Fundamental completo,21,17.5,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Médio incompleto,17,14.17,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Médio completo,13,10.83,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Superior incompleto,18,15.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Ensino Superior completo ou pós-graduação,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Não informado,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00

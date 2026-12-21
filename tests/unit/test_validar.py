@@ -18,9 +18,9 @@ def _df_propaae_valido() -> pd.DataFrame:
             "id_pseudo": ["a" * 64, "b" * 64, "c" * 64],
             "ano_referencia": [2024, 2024, 2024],
             "acao_permanencia": [
-                "Auxílio Moradia",
-                "Alimentação / Bandejão",
-                "Auxílio Transporte",
+                "Residência Universitária",
+                "Restaurante Universitário",
+                "Auxílio Permanência",
             ],
             "status_beneficio": ["Ativo", "Concluído", "Suspenso"],
         }

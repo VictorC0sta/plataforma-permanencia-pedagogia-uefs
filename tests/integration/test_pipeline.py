@@ -69,6 +69,7 @@ def test_pipeline_completo_sinteticos_e_log_estruturado(
         assert log_item["linhas_total"] == 180
         assert log_item["versao_esquema"]
         assert log_item["timestamp"]
+        assert "registros_veteranos_sem_par" in log_item
 
     manifesto = json.loads((dir_public / "manifesto.json").read_text(encoding="utf-8"))
     assert manifesto["anos_disponiveis"] == sorted(ANOS_ATIVOS)

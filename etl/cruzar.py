@@ -26,6 +26,7 @@ class MetricasCruzamento:
     total_propaae: int
     registros_pareados: int
     registros_sem_par_propaae: int
+    registros_veteranos_sem_par: int
     registros_sem_par_prograd: int
     total_sem_par: int
     taxa_correspondencia: float
@@ -115,6 +116,7 @@ def _executar_cruzamento_individual(
         total_propaae=total_propaae,
         registros_pareados=registros_pareados,
         registros_sem_par_propaae=registros_sem_par_propaae,
+        registros_veteranos_sem_par=registros_sem_par_propaae,
         registros_sem_par_prograd=registros_sem_par_prograd,
         total_sem_par=total_sem_par,
         taxa_correspondencia=taxa_correspondencia,
@@ -245,6 +247,7 @@ def _executar_modo_agregado(
         total_propaae=total_propaae,
         registros_pareados=0,
         registros_sem_par_propaae=total_propaae,
+        registros_veteranos_sem_par=total_propaae,
         registros_sem_par_prograd=total_prograd,
         total_sem_par=total_propaae + total_prograd,
         taxa_correspondencia=0.0,

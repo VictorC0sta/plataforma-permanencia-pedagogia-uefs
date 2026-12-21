@@ -1,0 +1,159 @@
+{
+  "metadados": {
+    "tabela": "taxa_acesso_renda",
+    "versao_esquema": "1.0.0",
+    "data_geracao": "2026-12-18T20:50:56.931688+00:00",
+    "limiar_supressao": 5,
+    "anos_disponiveis": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "dados": [
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Até 1 SM",
+      "n_grupo": 35,
+      "n": 18,
+      "percentual": 51.43,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n_grupo": 21,
+      "n": 5,
+      "percentual": 23.81,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n_grupo": 36,
+      "n": 13,
+      "percentual": 36.11,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n_grupo": 12,
+      "n": 5,
+      "percentual": 41.67,
+      "suprimido": false
+    },
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2024,
+      "faixa_renda_familiar": "Não informado",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Até 1 SM",
+      "n_grupo": 28,
+      "n": 11,
+      "percentual": 39.29,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n_grupo": 41,
+      "n": 16,
+      "percentual": 39.02,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n_grupo": 27,
+      "n": 12,
+      "percentual": 44.44,
+      "suprimido": false
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2025,
+      "faixa_renda_familiar": "Não informado",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Até 1 SM",
+      "n_grupo": 37,
+      "n": 14,
+      "percentual": 37.84,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Mais de 1 a 1,5 SM",
+      "n_grupo": 29,
+      "n": 11,
+      "percentual": 37.93,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Mais de 1,5 a 3 SM",
+      "n_grupo": 28,
+      "n": 12,
+      "percentual": 42.86,
+      "suprimido": false
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Mais de 3 a 5 SM",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Acima de 5 SM",
+      "n_grupo": null,
+      "n": null,
+      "percentual": null,
+      "suprimido": true
+    },
+    {
+      "ano": 2026,
+      "faixa_renda_familiar": "Não informado",
+      "n_grupo": 10,
+      "n": 7,
+      "percentual": 70.0,
+      "suprimido": false
+    }
+  ]
+}

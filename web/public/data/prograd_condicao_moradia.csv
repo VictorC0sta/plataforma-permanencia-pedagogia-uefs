@@ -1,0 +1,16 @@
+ano,categoria,n,percentual,suprimido,versao_esquema,data_geracao
+2024,Casa da família,70,58.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Moradia própria/alugada na cidade,22,18.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Residência universitária,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Outra,12,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Não informado,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Casa da família,64,53.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Moradia própria/alugada na cidade,24,20.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Residência universitária,9,7.5,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Outra,17,14.17,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Não informado,6,5.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Casa da família,62,51.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Moradia própria/alugada na cidade,21,17.5,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Residência universitária,13,10.83,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Outra,12,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Não informado,12,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00

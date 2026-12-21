@@ -1,19 +1,25 @@
 ano,categoria,n,percentual,suprimido,versao_esquema,data_geracao
-2024,Auxílio Moradia,10,16.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Alimentação / Bandejão,19,31.67,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Auxílio Transporte,12,20.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Auxílio-Creche,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Bolsa Permanência / Apoio Pedagógico,8,13.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2024,Auxílio Material Didático / Inclusão Digital,5,8.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Auxílio Moradia,14,23.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Alimentação / Bandejão,11,18.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Auxílio Transporte,14,23.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Auxílio-Creche,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Bolsa Permanência / Apoio Pedagógico,9,15.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2025,Auxílio Material Didático / Inclusão Digital,6,10.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Auxílio Moradia,14,23.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Alimentação / Bandejão,12,20.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Auxílio Transporte,17,28.33,False,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Auxílio-Creche,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Bolsa Permanência / Apoio Pedagógico,,,True,1.0.0,2026-12-15T18:44:27.785444+00:00
-2026,Auxílio Material Didático / Inclusão Digital,9,15.0,False,1.0.0,2026-12-15T18:44:27.785444+00:00
+2024,Residência Universitária,13,21.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Restaurante Universitário,8,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Auxílio Residente,9,15.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Auxílio Permanência,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Auxílio Emergencial,8,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Apoio a Entidades Estudantis,6,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Apoio Psicossocial/Pedagógico/Clínico,7,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2024,Apoio a Ações Culturais/Desportivas/Recreativas,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Residência Universitária,8,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Restaurante Universitário,10,16.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Auxílio Residente,6,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Auxílio Permanência,5,8.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Auxílio Emergencial,7,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Apoio a Entidades Estudantis,8,13.33,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Apoio Psicossocial/Pedagógico/Clínico,9,15.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2025,Apoio a Ações Culturais/Desportivas/Recreativas,7,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Residência Universitária,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Restaurante Universitário,9,15.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Auxílio Residente,7,11.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Auxílio Permanência,,,True,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Auxílio Emergencial,10,16.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Apoio a Entidades Estudantis,9,15.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Apoio Psicossocial/Pedagógico/Clínico,10,16.67,False,1.0.0,2026-12-18T20:50:56.931688+00:00
+2026,Apoio a Ações Culturais/Desportivas/Recreativas,6,10.0,False,1.0.0,2026-12-18T20:50:56.931688+00:00

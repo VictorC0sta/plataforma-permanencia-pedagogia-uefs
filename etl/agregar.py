@@ -5,7 +5,7 @@ from typing import Any
 
 import pandas as pd
 
-from etl.config import LIMIAR_SUPRESSAO
+from etl.config import LIMIAR_SUPRESSAO, MAPAS_RECLASSIFICACAO_PLURIANUAL
 from etl.schema import carregar_dicionario
 
 COLUNAS_IDENTIFICADORAS_PROIBIDAS = frozenset({"matricula", "nome", "id_pseudo"})
@@ -19,11 +19,28 @@ VARIAVEIS_PROGRAD_UNIVARIADAS = (
     "raca_cor",
     "genero",
     "situacao_trabalho",
+    "meio_transporte",
+    "participa_renda_familiar",
+    "tipo_escola_fundamental",
+    "expectativa_ensino_superior",
+    "condicao_moradia",
+    "lingua_estrangeira",
+    "acesso_computador",
+    "acesso_internet",
 )
 
 VARIAVEIS_PROPAAE_UNIVARIADAS = (
     "acao_permanencia",
     "status_beneficio",
+)
+
+MODALIDADES_RECOLAPSADAS_INFERENCIA = frozenset(
+    {
+        "Cota Indígena",
+        "Cota Quilombola",
+        "Cota Cigano",
+        "Cota Trans/Travesti/Transgênero",
+    }
 )
 
 
@@ -195,7 +212,7 @@ def agregar_univariada(
     limiar: int = LIMIAR_SUPRESSAO,
     rotulo_ausente: str | None = "Não informado",
 ) -> pd.DataFrame:
-    """Agrega contagem e percentual por categoria (e opcionalmente por ano) com supressão."""
+    """Agrega frequências por categoria; ações contam registros de benefício."""
     trabalho = _preparar_base_categorica(df, [coluna], col_ano, rotulo_ausente)
     if trabalho.empty:
         colunas_vazias = (["ano"] if col_ano else []) + [
@@ -298,6 +315,253 @@ def agregar_cruzada(
     )
 
 
+def agregar_plurianual(
+    df: pd.DataFrame,
+    col_linha: str,
+    col_coluna: str,
+    *,
+    limiar: int = LIMIAR_SUPRESSAO,
+) -> pd.DataFrame:
+    """Recolapsa categorias e agrega benefícios de vários anos sem dimensão temporal."""
+    trabalho = df.copy()
+    for coluna in (col_linha, col_coluna):
+        mapa = MAPAS_RECLASSIFICACAO_PLURIANUAL.get(coluna)
+        if mapa is None:
+            raise ValueError(
+                f"Não há mapa de recategorização plurianual para '{coluna}'."
+            )
+        if coluna not in trabalho.columns:
+            raise ValueError(f"Coluna ausente para agregação plurianual: '{coluna}'.")
+        trabalho[coluna] = trabalho[coluna].astype("object").replace(mapa)
+
+    return agregar_cruzada(
+        trabalho,
+        col_linha,
+        col_coluna,
+        limiar=limiar,
+    )
+
+
+def _suprimir_taxa_acesso(
+    df: pd.DataFrame,
+    *,
+    col_grupo: str,
+    col_acao: str | None,
+    limiar: int,
+) -> pd.DataFrame:
+    """Suprime métricas de taxas em conjunto, incluindo as supressões secundárias."""
+    resultado = df.copy().reset_index(drop=True)
+    if resultado.empty:
+        resultado["suprimido"] = pd.Series(dtype=bool)
+        for coluna in ("n_grupo", "n", "percentual"):
+            resultado[coluna] = pd.Series(dtype="object")
+        return resultado
+
+    n = pd.to_numeric(resultado["n"], errors="raise").astype("int64")
+    n_grupo = pd.to_numeric(resultado["n_grupo"], errors="raise").astype("int64")
+    if (n < 0).any() or (n_grupo < 0).any():
+        raise ValueError("Contagens negativas não são permitidas nas taxas de acesso.")
+
+    suprimido = (n < limiar) | (n_grupo < limiar)
+    eixos = [["ano"]]
+    if col_acao is not None:
+        eixos = [["ano", col_acao], ["ano", col_grupo]]
+
+    alterado = True
+    while alterado:
+        alterado = False
+        for eixo in eixos:
+            grupos = [
+                grupo.index.tolist()
+                for _, grupo in resultado.groupby(eixo, dropna=False, sort=False)
+            ]
+            for indices in grupos:
+                suprimidos_grupo = [idx for idx in indices if bool(suprimido.loc[idx])]
+                if len(suprimidos_grupo) != 1:
+                    continue
+                candidatos = [
+                    idx for idx in indices if not bool(suprimido.loc[idx])
+                ]
+                candidato = _selecionar_candidato_secundario(candidatos, n)
+                if candidato is not None:
+                    suprimido.loc[candidato] = True
+                    alterado = True
+
+    resultado["suprimido"] = suprimido.astype(bool)
+    for coluna, valores in (
+        ("n_grupo", n_grupo),
+        ("n", n),
+        ("percentual", pd.to_numeric(resultado["percentual"], errors="raise")),
+    ):
+        resultado[coluna] = pd.Series(
+            [
+                None if bool(suprimido.loc[idx]) else valores.loc[idx]
+                for idx in resultado.index
+            ],
+            index=resultado.index,
+            dtype="object",
+        )
+    return resultado
+
+
+def agregar_taxa_acesso(
+    df_cruzado: pd.DataFrame,
+    df_prograd: pd.DataFrame,
+    col_grupo: str | list[str] | tuple[str, ...],
+    col_ano: str,
+    *,
+    limiar: int = LIMIAR_SUPRESSAO,
+) -> pd.DataFrame:
+    """Calcula taxas de acesso por coorte com estudantes distintos como unidade.
+
+    PROGRAD e o cruzamento são deduplicados por ``id_pseudo`` e ano antes da
+    contagem. Na tabela grupo-ação, cada estudante conta uma vez por ação; nas
+    frequências de ações, ``agregar_univariada`` conta cada registro de benefício.
+    """
+    colunas_grupo = [col_grupo] if isinstance(col_grupo, str) else list(col_grupo)
+    if len(colunas_grupo) not in (1, 2):
+        raise ValueError("col_grupo deve conter uma dimensão ou grupo e ação.")
+    if limiar < 1:
+        raise ValueError("limiar deve ser maior ou igual a 1.")
+
+    col_dimensao = colunas_grupo[0]
+    col_acao = colunas_grupo[1] if len(colunas_grupo) == 2 else None
+    colunas_prograd = ["id_pseudo", col_ano, col_dimensao]
+    colunas_cruzado = ["id_pseudo", col_ano, *colunas_grupo]
+    faltantes_prograd = [col for col in colunas_prograd if col not in df_prograd.columns]
+    faltantes_cruzado = [col for col in colunas_cruzado if col not in df_cruzado.columns]
+    if faltantes_prograd or faltantes_cruzado:
+        raise ValueError(
+            "Colunas ausentes para taxa de acesso: "
+            f"PROGRAD={faltantes_prograd}, cruzado={faltantes_cruzado}."
+        )
+
+    def preparar_base(df: pd.DataFrame, colunas: list[str]) -> pd.DataFrame:
+        base = df[colunas].copy()
+        base = base.dropna(subset=["id_pseudo", col_ano])
+        base[col_ano] = pd.to_numeric(base[col_ano], errors="raise").astype("int64")
+        base["id_pseudo"] = base["id_pseudo"].astype(str)
+        for coluna in colunas_grupo:
+            if coluna not in base.columns:
+                continue
+            if coluna == col_acao:
+                base = base[base[coluna].notna()].copy()
+            else:
+                base[coluna] = base[coluna].where(
+                    base[coluna].notna(),
+                    "Não informado",
+                )
+            base[coluna] = base[coluna].astype(str)
+        return base
+
+    base_prograd = preparar_base(df_prograd, colunas_prograd)
+    base_prograd = base_prograd.drop_duplicates(
+        subset=["id_pseudo", col_ano],
+        keep="first",
+    )
+    denominadores = (
+        base_prograd.groupby([col_ano, col_dimensao], dropna=False)["id_pseudo"]
+        .nunique()
+        .rename("n_grupo")
+        .reset_index()
+    )
+    categorias_grupo = _obter_categorias_dicionario(None).get(col_dimensao)
+    anos = sorted(base_prograd[col_ano].unique().tolist())
+    if categorias_grupo and anos:
+        categorias_grupo = list(categorias_grupo) + sorted(
+            set(denominadores[col_dimensao]) - set(categorias_grupo)
+        )
+        grupos_esperados = pd.MultiIndex.from_product(
+            [anos, categorias_grupo],
+            names=[col_ano, col_dimensao],
+        ).to_frame(index=False)
+        denominadores = grupos_esperados.merge(
+            denominadores,
+            on=[col_ano, col_dimensao],
+            how="left",
+        )
+        denominadores["n_grupo"] = denominadores["n_grupo"].fillna(0).astype("int64")
+
+    base_cruzado = preparar_base(df_cruzado, colunas_cruzado)
+    chaves_estudante = ["id_pseudo", col_ano, col_dimensao]
+    base_cruzado = base_cruzado.merge(
+        base_prograd[chaves_estudante].drop_duplicates(),
+        on=chaves_estudante,
+        how="inner",
+    )
+    if col_acao is None:
+        base_cruzado = base_cruzado.drop_duplicates(
+            subset=["id_pseudo", col_ano],
+            keep="first",
+        )
+        colunas_numerador = [col_ano, col_dimensao]
+    else:
+        base_cruzado = base_cruzado.drop_duplicates(
+            subset=["id_pseudo", col_ano, col_acao],
+            keep="first",
+        )
+        colunas_numerador = [col_ano, col_dimensao, col_acao]
+
+    numeradores = (
+        base_cruzado.groupby(colunas_numerador, dropna=False)["id_pseudo"]
+        .nunique()
+        .rename("n")
+        .reset_index()
+    )
+
+    chaves_resultado = [col_ano, col_dimensao]
+    if col_acao is None:
+        resultado = denominadores.merge(
+            numeradores,
+            on=chaves_resultado,
+            how="left",
+        )
+    else:
+        categorias_acao = _obter_categorias_dicionario(None).get(col_acao, [])
+        acoes = list(categorias_acao) + sorted(
+            set(base_cruzado[col_acao].dropna().unique()) - set(categorias_acao)
+        )
+        combinacoes = denominadores[chaves_resultado].drop_duplicates()
+        if acoes:
+            combinacoes = combinacoes.merge(
+                pd.DataFrame({col_acao: acoes}),
+                how="cross",
+            )
+        else:
+            combinacoes = combinacoes.iloc[0:0].copy()
+            combinacoes[col_acao] = pd.Series(dtype="object")
+        resultado = combinacoes.merge(
+            denominadores,
+            on=chaves_resultado,
+            how="left",
+        ).merge(
+            numeradores,
+            on=colunas_numerador,
+            how="left",
+        )
+
+    resultado["n"] = pd.to_numeric(resultado["n"], errors="coerce").fillna(0).astype("int64")
+    resultado["n_grupo"] = pd.to_numeric(
+        resultado["n_grupo"],
+        errors="raise",
+    ).astype("int64")
+    resultado["percentual"] = [
+        round(int(n) * 100.0 / int(total), 2) if int(total) > 0 else 0.0
+        for n, total in zip(resultado["n"], resultado["n_grupo"], strict=True)
+    ]
+    if col_ano != "ano":
+        resultado = resultado.rename(columns={col_ano: "ano"})
+
+    colunas_saida = ["ano", *colunas_grupo, "n_grupo", "n", "percentual"]
+    resultado = resultado[colunas_saida]
+    return _suprimir_taxa_acesso(
+        resultado,
+        col_grupo=col_dimensao,
+        col_acao=col_acao,
+        limiar=limiar,
+    )
+
+
 def _agregar_pre_agregado(
     df: pd.DataFrame,
     coluna: str,
@@ -341,7 +605,7 @@ def _validar_seguranca_tabelas(
     tabelas: dict[str, pd.DataFrame],
     limiar: int,
 ) -> None:
-    """Assegura que nenhuma tabela gerada contém PII ou célula 0 < n < limiar."""
+    """Assegura que tabelas não exponham PII, contagens pequenas ou taxas parciais."""
     for nome, tabela in tabelas.items():
         cols_proibidas = [
             col
@@ -352,12 +616,24 @@ def _validar_seguranca_tabelas(
             raise ValueError(
                 f"Tabela agregada '{nome}' contém colunas proibidas: {cols_proibidas}."
             )
-        if "n" in tabela.columns:
-            valores_validos = tabela["n"].dropna()
-            for val in valores_validos:
-                if 0 < int(val) < limiar:
+        if "suprimido" in tabela.columns:
+            suprimidos = tabela["suprimido"].astype(bool)
+            for coluna in ("n", "n_grupo", "percentual"):
+                if coluna in tabela.columns and tabela.loc[suprimidos, coluna].notna().any():
                     raise ValueError(
-                        f"Tabela agregada '{nome}' contém célula não suprimida com n={val}."
+                        f"Tabela agregada '{nome}' expõe {coluna} em linha suprimida."
+                    )
+
+        for coluna in ("n", "n_grupo"):
+            if coluna not in tabela.columns:
+                continue
+            valores_validos = tabela[coluna].dropna()
+            for val in valores_validos:
+                minimo_inclusivo = coluna == "n_grupo" or "n_grupo" in tabela.columns
+                if (int(val) < limiar if minimo_inclusivo else 0 < int(val) < limiar):
+                    raise ValueError(
+                        f"Tabela agregada '{nome}' contém célula não suprimida "
+                        f"com {coluna}={val}."
                     )
 
 
@@ -439,24 +715,99 @@ def agregar_indicadores(
                 limiar=limiar,
             )
 
-    if df_cruzado is not None and not df_cruzado.empty:
+    if df_cruzado is not None:
         col_ano_cruz = (
             "ano_referencia"
             if "ano_referencia" in df_cruzado.columns
             else ("ano_ingresso" if "ano_ingresso" in df_cruzado.columns else None)
         )
-        pares_cruzados = (
-            ("cruzamento_modalidade_acao", "modalidade_ingresso", "acao_permanencia"),
-            ("cruzamento_renda_acao", "faixa_renda_familiar", "acao_permanencia"),
-            ("cruzamento_raca_acao", "raca_cor", "acao_permanencia"),
-        )
-        for nome_tab, col_a, col_b in pares_cruzados:
-            if col_a in df_cruzado.columns and col_b in df_cruzado.columns:
-                tabelas[nome_tab] = agregar_cruzada(
-                    df_cruzado,
-                    col_a,
-                    col_b,
+        if not df_cruzado.empty:
+            pares_cruzados = (
+                ("cruzamento_modalidade_acao", "modalidade_ingresso", "acao_permanencia"),
+                ("cruzamento_renda_acao", "faixa_renda_familiar", "acao_permanencia"),
+                ("cruzamento_raca_acao", "raca_cor", "acao_permanencia"),
+            )
+            for nome_tab, col_a, col_b in pares_cruzados:
+                if col_a in df_cruzado.columns and col_b in df_cruzado.columns:
+                    tabelas[nome_tab] = agregar_cruzada(
+                        df_cruzado,
+                        col_a,
+                        col_b,
+                        col_ano=col_ano_cruz,
+                        limiar=limiar,
+                    )
+
+            pares_plurianuais = (
+                ("plurianual_modalidade_acao", "modalidade_ingresso", "acao_permanencia"),
+                ("plurianual_renda_acao", "faixa_renda_familiar", "acao_permanencia"),
+                ("plurianual_raca_acao", "raca_cor", "acao_permanencia"),
+            )
+            for nome_tab, col_a, col_b in pares_plurianuais:
+                if col_a in df_cruzado.columns and col_b in df_cruzado.columns:
+                    tabelas[nome_tab] = agregar_plurianual(
+                        df_cruzado,
+                        col_a,
+                        col_b,
+                        limiar=limiar,
+                    )
+
+            if (
+                "modalidade_ingresso" in df_cruzado.columns
+                and "acao_permanencia" in df_cruzado.columns
+            ):
+                df_modalidade_inferencia = df_cruzado.copy()
+                df_modalidade_inferencia["modalidade_ingresso"] = (
+                    df_modalidade_inferencia["modalidade_ingresso"]
+                    .astype("object")
+                    .replace(
+                        {
+                            categoria: "Outras cotas"
+                            for categoria in MODALIDADES_RECOLAPSADAS_INFERENCIA
+                        }
+                    )
+                )
+                tabelas["cruzamento_modalidade_acao_inferencia"] = agregar_cruzada(
+                    df_modalidade_inferencia,
+                    "modalidade_ingresso",
+                    "acao_permanencia",
                     col_ano=col_ano_cruz,
+                    limiar=limiar,
+                )
+
+        col_ano_taxas = (
+            "ano_ingresso"
+            if df_prograd is not None
+            and "ano_ingresso" in df_prograd.columns
+            and "ano_ingresso" in df_cruzado.columns
+            else (
+                "ano"
+                if df_prograd is not None
+                and "ano" in df_prograd.columns
+                and "ano" in df_cruzado.columns
+                else None
+            )
+        )
+        if (
+            df_prograd is not None
+            and not df_prograd.empty
+            and "id_pseudo" in df_prograd.columns
+            and "id_pseudo" in df_cruzado.columns
+            and col_ano_taxas is not None
+        ):
+            for nome_tabela, grupo in (
+                ("taxa_acesso_modalidade", "modalidade_ingresso"),
+                ("taxa_acesso_renda", "faixa_renda_familiar"),
+                ("taxa_acesso_raca", "raca_cor"),
+                (
+                    "taxa_acesso_modalidade_acao",
+                    ("modalidade_ingresso", "acao_permanencia"),
+                ),
+            ):
+                tabelas[nome_tabela] = agregar_taxa_acesso(
+                    df_cruzado,
+                    df_prograd,
+                    grupo,
+                    col_ano_taxas,
                     limiar=limiar,
                 )
 
